@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #102b50;
+  --navy-deep: #091d36;
+  --yellow: #f5c928;
+  --ink: #142238;
+  --muted: #64748b;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #fff; color: var(--ink); font-family: Arial, Helvetica, sans-serif; }
+::selection { background: var(--yellow); color: var(--navy); }
+.container { width: min(1180px, calc(100% - 40px)); margin-inline: auto; }
+.eyebrow { color: #b58a00; font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+.section-title { color: var(--navy); font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 800; letter-spacing: -.045em; line-height: 1.08; }
+.btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 9px; border-radius: 999px; background: var(--yellow); padding: 14px 22px; color: var(--navy); font-weight: 800; transition: transform .2s, box-shadow .2s; }
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 25px #f5c92844; }
+.btn-outline { display: inline-flex; align-items: center; justify-content: center; border: 1px solid #ffffff70; border-radius: 999px; padding: 13px 21px; color: white; font-weight: 700; }
+.card { border: 1px solid #e7edf4; border-radius: 22px; background: white; box-shadow: 0 12px 40px #102b5008; }
