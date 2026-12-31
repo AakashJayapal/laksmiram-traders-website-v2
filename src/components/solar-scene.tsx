@@ -12,6 +12,7 @@ export default function SolarScene() {
     let frame = 0;
     let renderer: import("three").WebGLRenderer | undefined;
     let cleanup: (() => void) | undefined;
+    let previousNight = false;
 
     async function start() {
       const THREE = await import("three");
@@ -122,7 +123,7 @@ export default function SolarScene() {
         const t=(clock.getElapsedTime()%24)/24;
         const isNight=t>.53 || t<.08;
         const daylight=Math.max(0,Math.sin((t-.08)*Math.PI*1.8));
-        setNight(isNight);
+        if (isNight !== previousNight) { previousNight = isNight; setNight(isNight); }
         sunOrb.position.set(-4+8*t,1.4+4*Math.sin(t*Math.PI),-3.5);
         sunGlow.position.copy(sunOrb.position);
         sunGlow.intensity=daylight*5;
