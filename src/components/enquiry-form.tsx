@@ -2,6 +2,7 @@
 
 import { FormEvent, useState } from "react";
 import { supabase } from "@/lib/supabase";
+import { ArrowUpRight, Send } from "lucide-react";
 
 export default function EnquiryForm() {
   const [status, setStatus] = useState("");
@@ -48,7 +49,7 @@ export default function EnquiryForm() {
       <label className="text-sm font-bold text-slate-700 sm:col-span-2">What do you need? *<select name="requirement" required defaultValue="" className="mt-2 w-full rounded-xl border border-slate-200 bg-white px-4 py-3 font-normal outline-none focus:border-[#d3a900]"><option value="" disabled>Select a solution</option><option>Residential solar</option><option>Commercial solar</option><option>Industrial solar</option><option>Solar UPS / battery backup</option><option>Industrial UPS</option><option>Other / consultation</option></select></label>
       <label className="text-sm font-bold text-slate-700 sm:col-span-2">Project details<textarea name="message" rows={4} placeholder="Tell us about your location, power needs or project..." className="mt-2 w-full resize-y rounded-xl border border-slate-200 px-4 py-3 font-normal outline-none focus:border-[#d3a900]"/></label>
     </div>
-    <button disabled={busy} className="btn-primary mt-6 w-full disabled:cursor-wait disabled:opacity-60">{busy ? "Sending..." : "Submit enquiry"}</button>
+    <button type="submit" disabled={busy} aria-busy={busy} className="submit-text mt-7" >{busy ? <><span className="submit-spinner" aria-hidden="true"/> Sending enquiry...</> : <> <Send size={16} strokeWidth={1.8} aria-hidden="true"/> <span>Submit enquiry</span> <ArrowUpRight size={17} strokeWidth={1.8} aria-hidden="true"/></>}</button>
     {status && <p role="status" className="mt-4 text-sm font-semibold text-[#102b50]">{status}</p>}
     <p className="mt-4 text-xs leading-5 text-slate-400">Your details will be used only to respond to this enquiry.</p>
   </form>;
