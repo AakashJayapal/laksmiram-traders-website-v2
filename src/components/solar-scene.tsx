@@ -128,7 +128,7 @@ export default function SolarScene() {
         sunGlow.position.copy(sunOrb.position);
         sunGlow.intensity=daylight*5;
         sunLight.intensity=.35+daylight*3;
-        scene.background!.set(isNight?"#071525":"#8ca8b5");
+        scene.background = new THREE.Color(isNight?"#071525":"#8ca8b5");
         scene.fog!.color.set(isNight?"#071525":"#8ca8b5");
         stars.visible=isNight; starMat.opacity=isNight?.9:0;
         windowMat.emissive.set(isNight?"#ffbd58":"#000000");
