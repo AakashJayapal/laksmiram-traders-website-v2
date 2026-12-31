@@ -1,105 +1,95 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, Sun, House, Factory, Building2, BatteryCharging, ShieldCheck, Zap, Wrench, MapPin, Phone, Mail, CheckCircle2, Menu, ArrowRight, Settings2, ClipboardCheck, HardHat, Headset } from "lucide-react";
+import { ArrowDown, ArrowRight, ArrowUpRight, BatteryCharging, Building2, Check, ChevronDown, Factory, Home, Layers3, MapPin, Menu, Phone, ShieldCheck, Sun, Zap, Cable, Settings2, ClipboardCheck, HardHat, Headset, Mail, MessageCircle, MoveUpRight, Sparkles } from "lucide-react";
 import EnquiryForm from "@/components/enquiry-form";
 
 const phone = "tel:+918122277007";
-const whatsapp = "https://wa.me/918122277007?text=Hello%20Laksmiram%20Traders%2C%20I%20would%20like%20to%20discuss%20a%20solar%20energy%20requirement.";
-
-const solutions = [
-  { icon: Sun, number: "01", title: "Solar power systems", text: "Solar energy solutions planned around your property, electricity usage and installation requirements.", tags: ["Residential", "Commercial"] },
-  { icon: BatteryCharging, number: "02", title: "Solar UPS & backup", text: "Backup configurations designed to support essential loads when the grid supply is interrupted.", tags: ["Battery backup", "Power continuity"] },
-  { icon: Zap, number: "03", title: "Industrial UPS", text: "Power protection options for facilities where dependable electrical supply is important to operations.", tags: ["Industrial", "Critical loads"] },
-  { icon: Settings2, number: "04", title: "System integration", text: "Support with system sizing, equipment compatibility, configuration and installation planning.", tags: ["System planning", "Integration"] },
+const phoneDisplay = "+91 81222 77007";
+const whatsapp = "https://wa.me/918122277007?text=Hello%20Laksmiram%20Traders%2C%20I%20would%20like%20to%20discuss%20a%20solar%20or%20power%20backup%20requirement.";
+const services = [
+  { no:"01", icon:Sun, title:"Solar power systems", desc:"Solar energy systems planned around your property, electricity usage and installation requirements.", tags:["Homes","Commercial","Industrial"] },
+  { no:"02", icon:BatteryCharging, title:"Solar UPS & battery backup", desc:"Backup configurations designed to support essential electrical loads when grid supply is interrupted.", tags:["Backup","Power continuity"] },
+  { no:"03", icon:Zap, title:"Industrial UPS", desc:"Power protection options for facilities where dependable electrical supply is important to operations.", tags:["Industrial","Critical loads"] },
+  { no:"04", icon:Settings2, title:"System integration", desc:"Guidance on system sizing, equipment compatibility, configuration and installation planning.", tags:["Planning","Integration"] },
 ];
-
-const applications = [
-  { icon: House, title: "Homes", text: "Make informed decisions about household solar generation and backup power." },
-  { icon: Building2, title: "Commercial spaces", text: "Explore energy solutions for shops, offices, apartments and business premises." },
-  { icon: Factory, title: "Industries", text: "Review power and backup requirements for industrial facilities and operations." },
-  { icon: ShieldCheck, title: "Hospitals & institutions", text: "Consider dependable backup options for essential equipment and facilities." },
+const segments = [
+  { icon:Home, title:"Residential", text:"Explore solar generation and backup options for independent homes and residential properties." },
+  { icon:Building2, title:"Commercial", text:"Consider energy solutions for offices, retail spaces, apartments, hotels and business premises." },
+  { icon:Factory, title:"Industrial", text:"Review solar and power protection requirements for factories and industrial operations." },
+  { icon:ShieldCheck, title:"Institutions", text:"Plan backup power options for hospitals, educational facilities and essential services." },
 ];
-
-const process = [
-  { icon: ClipboardCheck, step: "01", title: "Understand", text: "We discuss your site, usage pattern and power requirements." },
-  { icon: Settings2, step: "02", title: "Plan", text: "We identify suitable system options and configuration considerations." },
-  { icon: HardHat, step: "03", title: "Implement", text: "The proposed solution moves into equipment, installation and commissioning planning." },
-  { icon: Headset, step: "04", title: "Support", text: "We remain a point of contact for your solution-related queries." },
+const steps = [
+  {icon:ClipboardCheck,no:"01",title:"Understand",text:"We learn about your location, usage pattern, site and power requirements."},
+  {icon:Settings2,no:"02",title:"Evaluate",text:"We discuss suitable system types, capacity considerations and equipment compatibility."},
+  {icon:HardHat,no:"03",title:"Plan & implement",text:"The agreed solution moves into proposal, equipment and installation planning."},
+  {icon:Headset,no:"04",title:"Stay connected",text:"Our team remains a point of contact for solution-related questions and support."},
 ];
-
 const faqs = [
-  { q: "Do you provide solar solutions outside Tiruvannamalai?", a: "Laksmiram Traders is based in Tiruvannamalai and serves customers across Tamil Nadu. Contact our team with your project location to discuss availability." },
-  { q: "Can you help me choose the right solar system capacity?", a: "Yes. Share your electricity usage, property details and intended loads. The team can discuss suitable system sizing and configuration." },
-  { q: "Do you provide battery backup and UPS solutions?", a: "Yes. Our solutions include solar UPS, battery backup and industrial UPS options, depending on the application and requirement." },
-  { q: "How do I request a consultation?", a: "Call +91 81222 77007, message us on WhatsApp or submit the enquiry form on this page." },
+  ["Do you serve customers outside Tiruvannamalai?","Laksmiram Traders is based in Tiruvannamalai and serves customers across Tamil Nadu. Share your project location with our team to discuss service availability."],
+  ["Can you recommend the right solar capacity?","Yes. Share your recent electricity usage, site location, available roof area and the type of loads you want to support. The system requirement can then be discussed."],
+  ["Do you provide UPS and battery backup solutions?","Yes. Our solution areas include solar UPS, battery backup and industrial UPS, depending on the application and requirement."],
+  ["Can I enquire for a home, business or factory?","Yes. The enquiry form allows you to select residential, commercial, industrial or power backup requirements."],
+  ["How do I get started?","Call our team, send a WhatsApp message or submit the enquiry form. Include your location and a brief description of your requirement."],
 ];
+function Eyebrow({children,light=false}:{children:React.ReactNode;light?:boolean}){return <p className={light?"eyebrow eyebrow-light":"eyebrow"}>{children}</p>}
+function SectionTitle({eyebrow,title,copy,light=false}:{eyebrow:string;title:string;copy:string;light?:boolean}){return <div className="section-intro"><Eyebrow light={light}>{eyebrow}</Eyebrow><h2 className={light?"section-title title-light":"section-title"}>{title}</h2><p className={light?"section-copy copy-light":"section-copy"}>{copy}</p></div>}
+export default function Home(){
+ return <main>
+  <div className="utility-bar"><div className="wrap utility-inner"><span><MapPin size={13}/> Tiruvannamalai, Tamil Nadu <i/> Serving across Tamil Nadu</span><a href={phone}><Phone size={13}/>{phoneDisplay}</a></div></div>
+  <header className="header"><nav className="wrap nav" aria-label="Main navigation">
+   <Link href="#" className="logo" aria-label="Laksmiram Traders home"><Image src="/laksmiram-logo.webp" alt="Laksmiram Traders" width={190} height={80} priority/></Link>
+   <div className="nav-links"><a href="#solutions">Solutions</a><a href="#sectors">Who we serve</a><a href="#approach">Our process</a><a href="#about">About us</a><a href="#faq">FAQs</a></div>
+   <a href="#contact" className="nav-action">Talk to our team <ArrowUpRight size={16}/></a>
+   <details className="mobile-nav"><summary aria-label="Open navigation"><Menu/></summary><div className="mobile-nav-panel"><a href="#solutions">Solutions</a><a href="#sectors">Who we serve</a><a href="#approach">Our process</a><a href="#about">About us</a><a href="#faq">FAQs</a><a href="#contact">Contact</a><a href={phone}>Call {phoneDisplay}</a></div></details>
+  </nav></header>
 
-function SectionIntro({ eyebrow, title, text, light = false }: { eyebrow: string; title: string; text?: string; light?: boolean }) {
-  return <div className="max-w-[700px]"><p className={light ? "eyebrow eyebrow-light" : "eyebrow"}>{eyebrow}</p><h2 className={light ? "section-title section-title-light mt-4" : "section-title mt-4"}>{title}</h2>{text && <p className={light ? "section-copy section-copy-light mt-5" : "section-copy mt-5"}>{text}</p>}</div>;
+  <section className="hero">
+   <div className="hero-bg"/><div className="hero-wash"/>
+   <div className="wrap hero-layout">
+    <div className="hero-copy">
+     <div className="eyebrow hero-eyebrow"><span className="live-dot"/> Complete solar & power solutions</div>
+     <h1>Energy that works<br/><em>for your world.</em></h1>
+     <p className="hero-lead">Solar power, UPS and battery backup solutions for homes, businesses and industries — thoughtfully planned around your requirements.</p>
+     <div className="hero-ctas"><a className="btn-primary" href="#contact">Discuss your requirement <ArrowUpRight size={17}/></a><a className="btn-underline" href="#solutions">Explore solutions <ArrowDown size={15}/></a></div>
+     <div className="hero-local"><MapPin size={15}/><span>Based in Tiruvannamalai. Serving customers across Tamil Nadu.</span></div>
+    </div>
+    <div className="hero-aside"><span className="aside-rule"/><span>Solar generation<br/>Power backup<br/>System integration</span></div>
+   </div>
+   <div className="hero-foot"><div className="wrap hero-foot-inner"><span>LAKSMIRAM TRADERS <b> / </b> SOLAR POWER SOLUTIONS</span><span>Explore what we do <ArrowDown size={14}/></span></div></div>
+  </section>
+
+  <section className="trust-strip"><div className="wrap trust-grid">
+   <div><Sun/><span><b>Solar energy</b><small>Generation solutions</small></span></div>
+   <div><BatteryCharging/><span><b>Power backup</b><small>UPS & battery systems</small></span></div>
+   <div><Factory/><span><b>Multiple sectors</b><small>Homes to industries</small></span></div>
+   <div><MapPin/><span><b>Tamil Nadu</b><small>Local base, state-wide reach</small></span></div>
+  </div></section>
+
+  <section id="solutions" className="section solutions-section"><div className="wrap">
+   <div className="section-head-row"><SectionTitle eyebrow="Our solutions" title="One partner for your energy requirements." copy="Explore our core solution areas. Each recommendation starts with understanding your site, usage and the equipment you need to support."/><div className="head-note">01 <span>/</span> SOLUTIONS</div></div>
+   <div className="service-grid">{services.map(s=><article className="service-card" key={s.no}><div className="service-meta"><span>{s.no}</span><s.icon size={26} strokeWidth={1.55}/></div><h3>{s.title}</h3><p>{s.desc}</p><div className="service-tags">{s.tags.map(t=><span key={t}>{t}</span>)}</div><a href="#contact" aria-label={"Enquire about "+s.title} className="service-link"><ArrowUpRight size={19}/></a></article>)}</div>
+  </div></section>
+
+  <section id="sectors" className="section sectors-section"><div className="wrap">
+   <SectionTitle eyebrow="Solutions by application" title="Different spaces. Different power needs." copy="The right system depends on how a building or facility uses electricity. Start with the application that best describes your requirement."/>
+   <div className="sector-grid">{segments.map((s,i)=><a className="sector-card" href="#contact" key={s.title}><div className="sector-top"><span>0{i+1}</span><s.icon size={27}/></div><h3>{s.title}</h3><p>{s.text}</p><span className="sector-more">Discuss your needs <ArrowUpRight size={15}/></span></a>)}</div>
+  </div></section>
+
+  <section id="about" className="about-section"><div className="about-visual"><Image src="https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1500&q=88" alt="Rooftop solar panels in a commercial setting" fill sizes="(max-width: 800px) 100vw, 50vw" className="image-cover"/><div className="image-label"><span>LT</span><div><b>LAKSMIRAM TRADERS</b><small>Tiruvannamalai, Tamil Nadu</small></div></div></div><div className="about-content"><Eyebrow>About Laksmiram Traders</Eyebrow><h2 className="section-title">Practical energy solutions, built around your needs.</h2><p className="section-copy">Laksmiram Traders provides complete solar energy and power backup solutions for residential, commercial and industrial requirements.</p><p className="section-copy">Based in Tiruvannamalai, we work with customers across Tamil Nadu to understand their applications, discuss suitable systems and plan practical configurations.</p><div className="about-checks"><span><Check/> Requirement-led discussions</span><span><Check/> Solar and backup solutions</span><span><Check/> Residential to industrial applications</span></div><a className="inline-link" href="#contact">Speak with our team <ArrowUpRight size={16}/></a></div></section>
+
+  <section className="feature-band"><div className="feature-image"/><div className="feature-overlay"/><div className="wrap feature-content"><Eyebrow light>Plan with clarity</Eyebrow><h2>Start with your requirement.<br/><em>Build the right solution.</em></h2><p>Tell us about your property, electricity usage and power needs. Our team can help you take the next step.</p><a href="#contact" className="btn-primary">Request a callback <ArrowUpRight size={17}/></a></div></section>
+
+  <section id="approach" className="section process-section"><div className="wrap"><SectionTitle eyebrow="How we work" title="A straightforward path from enquiry to solution." copy="A clear conversation helps identify what your property or operation needs before system options are discussed."/><div className="process-grid">{steps.map(s=><article className="process-card" key={s.no}><div className="process-icon"><s.icon size={23}/><span>{s.no}</span></div><h3>{s.title}</h3><p>{s.text}</p></article>)}</div></div></section>
+
+  <section className="why-section"><div className="wrap why-layout"><div><Eyebrow light>Why work with us</Eyebrow><h2 className="section-title title-light">Clear information.<br/>Thoughtful planning.</h2><p className="section-copy copy-light">Choosing an energy system is an important decision. We focus on understanding the application and discussing options in terms you can evaluate.</p><a href="#contact" className="btn-light">Talk to our team <ArrowUpRight size={16}/></a></div><div className="why-list"><div><span><ClipboardCheck/></span><p><b>Understand the requirement</b><small>Start with site, usage and priorities.</small></p></div><div><span><Layers3/></span><p><b>Consider the complete system</b><small>Discuss capacity, compatibility and configuration.</small></p></div><div><span><Cable/></span><p><b>Solutions across applications</b><small>Residential, commercial and industrial needs.</small></p></div><div><span><MapPin/></span><p><b>Based in Tiruvannamalai</b><small>Serving customers across Tamil Nadu.</small></p></div></div></div></section>
+
+  <section id="faq" className="section faq-section"><div className="wrap faq-layout"><div><SectionTitle eyebrow="FAQs" title="A few things you may want to know." copy="If you have a question that is not covered here, contact our team directly."/></div><div className="faq-items">{faqs.map(([q,a])=><details key={q}><summary>{q}<ChevronDown size={18}/></summary><p>{a}</p></details>)}</div></div></section>
+
+  <section id="contact" className="contact-section"><div className="wrap"><div className="contact-intro"><div><Eyebrow>Contact our team</Eyebrow><h2 className="section-title">Let's understand your<br/>power requirement.</h2><p className="section-copy">Share a few details. We’ll get in touch to discuss your requirement and the next step.</p></div><div className="contact-callout"><small>Prefer to speak directly?</small><a href={phone}><Phone size={19}/><strong>{phoneDisplay}</strong></a><a href={whatsapp} target="_blank" rel="noreferrer"><MessageCircle size={17}/> Message us on WhatsApp <ArrowUpRight size={14}/></a></div></div>
+   <div className="contact-grid"><div className="contact-info"><div className="contact-info-row"><span><MapPin/></span><div><small>Office address</small><b>21/1/6, 4th Street, Gandhi Nagar,<br/>Tiruvannamalai – 606601</b></div></div><div className="contact-info-row"><span><Phone/></span><div><small>Call us</small><a href={phone}>{phoneDisplay}</a></div></div><div className="contact-info-row"><span><Mail/></span><div><small>Email</small><a href="mailto:laksmiramtraders@gmail.com">laksmiramtraders@gmail.com</a></div></div><div className="contact-info-note"><Sparkles size={19}/><p>Not sure which solution you need? Tell us about your property or business and we can start there.</p></div></div><EnquiryForm/></div>
+  </div></section>
+
+  <footer className="footer"><div className="wrap"><div className="footer-main"><div className="footer-brand"><Image src="/laksmiram-logo.webp" alt="Laksmiram Traders" width={190} height={80}/><p>Leaders in solar power solutions.</p><small>Complete solar energy and power backup solutions.</small></div><div className="footer-col"><b>Explore</b><a href="#solutions">Our solutions</a><a href="#sectors">Who we serve</a><a href="#approach">Our process</a><a href="#about">About us</a><a href="#faq">FAQs</a></div><div className="footer-col"><b>Our solutions</b><a href="#solutions">Solar power systems</a><a href="#solutions">Solar UPS & battery backup</a><a href="#solutions">Industrial UPS</a><a href="#solutions">System integration</a></div><div className="footer-col footer-contact"><b>Get in touch</b><a className="footer-phone" href={phone}>{phoneDisplay}</a><a href="mailto:laksmiramtraders@gmail.com">laksmiramtraders@gmail.com</a><span>21/1/6, 4th Street, Gandhi Nagar,<br/>Tiruvannamalai – 606601</span><a href={whatsapp} target="_blank" rel="noreferrer">WhatsApp us <ArrowUpRight size={14}/></a></div></div><div className="footer-bottom"><span>© {new Date().getFullYear()} Laksmiram Traders. All rights reserved.</span><span>Based in Tiruvannamalai · Serving Tamil Nadu</span><a href="#top">Back to top ↑</a></div></div></footer>
+  <div className="mobile-contact-bar"><a href={phone}><Phone size={17}/> Call</a><a href={whatsapp} target="_blank" rel="noreferrer"><MessageCircle size={17}/> WhatsApp</a><a href="#contact"><ArrowUpRight size={17}/> Enquire</a></div>
+ </main>
 }
-
-export default function Home() {
-  return (
-    <main>
-      <div className="topline"><div className="site-container topline-inner"><span>Solar energy & power solutions · Tiruvannamalai, Tamil Nadu</span><a href={phone}><Phone size={13}/> +91 81222 77007</a></div></div>
-      <header className="site-header">
-        <nav className="site-container nav-wrap" aria-label="Main navigation">
-          <Link href="#" className="brand" aria-label="Laksmiram Traders home"><Image src="/laksmiram-logo.webp" alt="Laksmiram Traders" width={190} height={150} priority className="brand-logo"/></Link>
-          <div className="desktop-nav"><a href="#about">About</a><a href="#solutions">Solutions</a><a href="#applications">Applications</a><a href="#approach">Our approach</a><a href="#contact">Contact</a></div>
-          <a className="nav-cta" href={phone}>Talk to an expert <ArrowUpRight size={16}/></a>
-          <details className="mobile-menu"><summary aria-label="Open navigation"><Menu size={23}/></summary><div className="mobile-menu-panel"><a href="#about">About</a><a href="#solutions">Solutions</a><a href="#applications">Applications</a><a href="#approach">Our approach</a><a href="#contact">Contact</a><a href={phone}>Call +91 81222 77007</a></div></details>
-        </nav>
-      </header>
-
-      <section className="hero">
-        <div className="hero-image" aria-hidden="true"/>
-        <div className="hero-shade" aria-hidden="true"/>
-        <div className="site-container hero-inner">
-          <div className="hero-content">
-            <div className="hero-kicker"><span className="kicker-dot"/><span>Energy solutions, thoughtfully planned</span></div>
-            <h1>Powering better<br/><em>energy decisions.</em></h1>
-            <p className="hero-description">Complete solar energy and power backup solutions for homes, businesses and industries across Tamil Nadu.</p>
-            <div className="hero-actions"><a href={phone} className="button-gold">Book a consultation <ArrowUpRight size={18}/></a><a href="#solutions" className="button-quiet">Explore our solutions <ArrowRight size={17}/></a></div>
-            <div className="hero-location"><MapPin size={16}/><span>Based in Tiruvannamalai · Serving Tamil Nadu</span></div>
-          </div>
-          <div className="hero-side-note"><span className="side-line"/><span>Solar · Backup · Power protection</span></div>
-        </div>
-        <div className="hero-bottom"><div className="site-container hero-bottom-inner"><span>01 / COMPLETE ENERGY SOLUTIONS</span><span>Built around your requirements <ArrowDownIcon/></span></div></div>
-      </section>
-
-      <section id="about" className="section section-about">
-        <div className="site-container about-grid">
-          <div className="about-photo-wrap"><Image src="https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1400&q=85" alt="Solar panels installed across a rooftop" fill sizes="(max-width: 900px) 100vw, 50vw" className="cover-photo"/><div className="photo-caption"><span className="caption-mark">LT</span><span><strong>LAKSMIRAM TRADERS</strong><small>Tiruvannamalai, Tamil Nadu</small></span></div></div>
-          <div className="about-copy"><p className="eyebrow">A considered approach to energy</p><h2 className="section-title mt-4">The right energy solution starts with understanding your needs.</h2><p className="section-copy mt-6">Laksmiram Traders provides complete solar energy and power backup solutions for residential, commercial and industrial requirements.</p><p className="section-copy mt-4">Based in Tiruvannamalai, we work with customers across Tamil Nadu to explore suitable systems, equipment compatibility and practical configurations for their properties and operations.</p><a href="#contact" className="text-link mt-8">Get in touch with our team <ArrowUpRight size={17}/></a></div>
-        </div>
-      </section>
-
-      <section id="solutions" className="section section-solutions">
-        <div className="site-container"><div className="section-heading-row"><SectionIntro eyebrow="What we do" title="Integrated solutions for your power needs." text="From solar generation to backup and power protection, explore solutions shaped around the way you use energy."/><span className="section-index">OUR<br/>CAPABILITIES / 04</span></div>
-          <div className="solution-grid">{solutions.map((s)=><article className="solution-card" key={s.number}><div className="solution-top"><span className="solution-number">{s.number}</span><s.icon size={27} strokeWidth={1.5}/></div><h3>{s.title}</h3><p>{s.text}</p><div className="tag-row">{s.tags.map(t=><span key={t}>{t}</span>)}</div><a href="#contact" aria-label={"Enquire about "+s.title} className="card-arrow"><ArrowUpRight size={19}/></a></article>)}</div>
-        </div>
-      </section>
-
-      <section id="applications" className="section section-applications">
-        <div className="site-container"><SectionIntro eyebrow="Where we work" title="Energy requirements differ. Your solution should too." text="We support conversations across a range of residential, commercial, institutional and industrial applications."/>
-          <div className="application-grid">{applications.map((a,i)=><article className="application-item" key={a.title}><span className="application-number">0{i+1}</span><div className="application-icon"><a.icon size={26} strokeWidth={1.5}/></div><h3>{a.title}</h3><p>{a.text}</p></article>)}</div>
-        </div>
-      </section>
-
-      <section className="image-break"><div className="image-break-photo"/><div className="image-break-overlay"/><div className="site-container image-break-content"><p className="eyebrow eyebrow-light">A more considered energy future</p><h2>Make your energy<br/>work smarter.</h2><p>Start with a conversation about your site, your usage and what matters most to your operation.</p><a href={phone} className="button-gold">Discuss your requirement <ArrowUpRight size={18}/></a></div></section>
-
-      <section id="approach" className="section section-approach"><div className="site-container"><SectionIntro eyebrow="How we work" title="A clear process. From first conversation to solution." text="Every project begins with understanding the requirement. These are the key stages we work through with customers."/><div className="process-grid">{process.map(p=><article className="process-item" key={p.step}><div className="process-top"><span>{p.step}</span><p.icon size={25} strokeWidth={1.5}/></div><h3>{p.title}</h3><p>{p.text}</p></article>)}</div></div></section>
-
-      <section id="why-us" className="section section-why"><div className="site-container why-grid"><div><SectionIntro eyebrow="Why Laksmiram Traders" title="Good decisions begin with the right guidance." text="We focus on understanding the application before discussing the system — helping you evaluate options with clarity." light/><a href="#contact" className="button-gold mt-8">Start a conversation <ArrowUpRight size={18}/></a></div><div className="why-points"><div><CheckCircle2/><span><strong>Requirement-led discussions</strong><small>Start with your actual usage and site needs.</small></span></div><div><CheckCircle2/><span><strong>Solutions across applications</strong><small>Residential, commercial and industrial requirements.</small></span></div><div><CheckCircle2/><span><strong>System and equipment guidance</strong><small>Consider capacity, compatibility and configuration.</small></span></div><div><CheckCircle2/><span><strong>Local base, state-wide reach</strong><small>Based in Tiruvannamalai, serving Tamil Nadu.</small></span></div></div></div></section>
-
-      <section className="section section-faq"><div className="site-container faq-grid"><SectionIntro eyebrow="Helpful information" title="Questions before you get started?" text="A few common questions about our solutions and service coverage."/><div className="faq-list">{faqs.map((f)=><details key={f.q}><summary>{f.q}<span>+</span></summary><p>{f.a}</p></details>)}</div></div></section>
-
-      <section id="contact" className="section section-contact"><div className="site-container"><div className="contact-heading"><SectionIntro eyebrow="Let's talk" title="Tell us what you need. We'll take it from there." text="Share a few details about your requirement and our team can get in touch to discuss the next step."/><div className="contact-direct"><span>Prefer to speak directly?</span><a href={phone}><Phone size={17}/> +91 81222 77007</a><a href={whatsapp} target="_blank" rel="noreferrer"><ArrowUpRight size={16}/> Message on WhatsApp</a></div></div><div className="contact-layout"><div className="contact-details"><div className="contact-detail"><span><MapPin size={19}/></span><div><small>Visit our office</small><strong>21/1/6, 4th Street, Gandhi Nagar,<br/>Tiruvannamalai – 606601</strong></div></div><div className="contact-detail"><span><Mail size={19}/></span><div><small>Email</small><a href="mailto:laksmiramtraders@gmail.com">laksmiramtraders@gmail.com</a></div></div><div className="contact-detail"><span><Phone size={19}/></span><div><small>Phone</small><a href={phone}>+91 81222 77007</a></div></div><div className="contact-note"><Sun size={21}/><p>Solar energy and power backup solutions for homes, businesses and industries across Tamil Nadu.</p></div></div><EnquiryForm/></div></div></section>
-
-      <footer className="site-footer"><div className="site-container"><div className="footer-main"><div className="footer-brand"><Image src="/laksmiram-logo.webp" alt="Laksmiram Traders" width={190} height={150} className="footer-logo"/><p>Leaders in solar power solutions.</p><span>Based in Tiruvannamalai. Serving Tamil Nadu.</span></div><div className="footer-links"><strong>Explore</strong><a href="#about">About</a><a href="#solutions">Solutions</a><a href="#applications">Applications</a><a href="#approach">Our approach</a></div><div className="footer-links"><strong>Connect</strong><a href={phone}>+91 81222 77007</a><a href="mailto:laksmiramtraders@gmail.com">Email our team</a><a href={whatsapp} target="_blank" rel="noreferrer">WhatsApp</a><a href="#contact">Request a consultation</a></div></div><div className="footer-bottom"><span>© {new Date().getFullYear()} Laksmiram Traders. All rights reserved.</span><span>Solar energy · Power backup · System integration</span></div></div></footer>
-      <a href={whatsapp} target="_blank" rel="noreferrer" className="whatsapp-float" aria-label="Chat with Laksmiram Traders on WhatsApp"><span className="whatsapp-dot"/> WhatsApp us</a>
-    </main>
-  );
-}
-
-function ArrowDownIcon() { return <span aria-hidden="true">↓</span>; }
