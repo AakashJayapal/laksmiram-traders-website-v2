@@ -244,3 +244,116 @@ button,input,select,textarea{font:inherit}
 .floating-call{background:var(--navy)}
 @media(max-width:760px){.floating-contact{right:14px;bottom:78px;gap:9px}.floating-contact a{height:48px;min-width:48px;padding:0 14px}.floating-contact a span{font-size:10px}body{padding-bottom:62px}}
 @media(prefers-reduced-motion:reduce){.floating-contact a{transition:none}}
+
+
+/* =========================================================
+   SOLAR NOCTURNE — dark premium visual system + motion layer
+   ========================================================= */
+:root{--navy:#dce9f5;--deep:#061321;--gold:#f2c94c;--gold-2:#d9a927;--ink:#e7eef6;--muted:#9aabba;--paper:#0a1b2c;--white:#0d2033;--line:#20364a}
+body{background:#071626;color:#e7eef6}
+.utility-bar{background:#030d18;color:#aebdca}
+.header{background:rgba(5,18,32,.94);border-bottom:1px solid #d5e8ff14}
+.logo img{filter:drop-shadow(0 2px 9px #f2c94c22)}
+.nav-links{color:#b8c7d6}
+.nav-links a:hover{color:var(--gold)}
+.nav-action{background:#eec544;color:#071626}
+.nav-action:hover{background:#ffdb69}
+.mobile-nav summary{color:#f4f7fb}
+.mobile-nav-panel{background:#0b2034;border-color:#294158;box-shadow:0 18px 45px #0008}
+.mobile-nav-panel a{color:#e6eef7}
+.mobile-nav-panel a:hover{background:#142d45}
+.hero{background:#061321}
+.hero-bg{filter:saturate(.82) contrast(1.08)}
+.hero-wash{background:linear-gradient(90deg,rgba(3,13,25,.98) 0%,rgba(5,22,40,.88) 45%,rgba(5,22,40,.28) 100%),linear-gradient(0deg,rgba(3,13,25,.62),transparent 48%)}
+.hero:after{content:"";position:absolute;z-index:0;inset:0;pointer-events:none;opacity:.24;background-image:linear-gradient(#f2c94c12 1px,transparent 1px),linear-gradient(90deg,#f2c94c12 1px,transparent 1px);background-size:76px 76px;mask-image:linear-gradient(90deg,transparent 25%,#000 100%);animation:solar-grid-drift 28s linear infinite}
+.hero-layout{z-index:1}
+.hero h1{ text-shadow:0 8px 36px #0005}
+.hero-lead{color:#c2d0de}
+.hero-local{color:#b3c4d4}
+.hero-foot{border-color:#ffffff25}
+.hero-foot-inner{color:#b9c9d8}
+.trust-strip{background:#091b2d;border-color:#20364a}
+.trust-grid>div{border-color:#20364a}
+.trust-grid b{color:#e7eef6}
+.trust-grid small{color:#91a3b5}
+.solutions-section,.process-section{background:#091b2d}
+.section-title{color:#edf4fb}
+.section-copy{color:#a7b7c7}
+.eyebrow{color:#e8bf45}
+.service-grid{background:#20364a;border-color:#20364a}
+.service-card{background:#0d2237}
+.service-card:hover{background:#132b42;box-shadow:0 18px 40px #0005}
+.service-card h3,.sector-card h3,.process-card h3{color:#edf4fb}
+.service-card>p,.sector-card p,.process-card p{color:#a3b4c4}
+.service-tags span{background:#172e43;color:#b7c5d2}
+.service-link{border-color:#2b4258;color:#f0c74b}
+.service-link:hover{background:#f0c74b;color:#071626;border-color:#f0c74b}
+.sectors-section{background:#071626}
+.sector-card{background:#0b1e31;border-color:#21384d}
+.sector-card:hover{background:#102940;border-color:#b18d36;box-shadow:0 16px 38px #0005}
+.sector-top span{color:#91a4b7}
+.sector-more{color:#e8c34e}
+.about-section{background:#0b1e31}
+.about-visual{background:#122a3e}
+.image-label{background:#071626;box-shadow:0 10px 30px #0005}
+.image-label b{color:#f0f5fa}
+.image-label small{color:#9cabb9}
+.about-content .section-copy{color:#a7b7c7}
+.about-checks span{color:#dce7f1}
+.inline-link{color:#f0ca55;border-color:#c79d32}
+.feature-band{background:#061321}
+.feature-overlay{background:linear-gradient(90deg,#04111ff5 0%,#061a2edb 58%,#061a2e55 100%)}
+.feature-content>p:not(.eyebrow){color:#c0cedc}
+.process-card{border-color:#294156}
+.process-icon span{color:#91a4b7}
+.why-section{background:#030e1a}
+.why-list{border-color:#294156}
+.why-list>div{border-color:#294156}
+.why-list>div>span{background:#f2c94c14;color:#f2c94c}
+.why-list small{color:#a7b7c7}
+.faq-section{background:#081a2b}
+.faq-items{border-color:#263d52}
+.faq-items details{border-color:#263d52}
+.faq-items summary{color:#e7eef6}
+.faq-items details>p{color:#a9b9c8}
+.contact-section{background:#0c2034}
+.contact-callout small,.contact-info-row small{color:#9babb9}
+.contact-callout>a,.contact-info-row b,.contact-info-row a{color:#edf4fb}
+.contact-info-row>span{background:#142d44;color:#f0c64a}
+.contact-info-note{background:#132c42;color:#dce8f2}
+.contact-info-note p{color:#c1ceda}
+.enquiry-card{background:#0b1e31;border-color:#294158;box-shadow:0 20px 55px #0004}
+.enquiry-heading{border-color:#294158}
+.enquiry-heading h3{color:#edf4fb}
+.enquiry-heading p{color:#a5b6c5}
+.field{color:#d6e1eb}
+.field-control,.field select{background:#071829;border-color:#2a435a;color:#aab9c7}
+.field-control input,.field-control textarea{color:#edf4fb}
+.field-control input::placeholder,.field-control textarea::placeholder{color:#71869a}
+.field-control:focus-within,.field select:focus{border-color:#d9a927;box-shadow:0 0 0 3px #f2c94c1c}
+.privacy-note{color:#91a3b4}
+.form-success{color:#8ad5a9}
+.submit-text{color:#f3cf5b;border-color:#d9a927}
+.submit-text:hover{color:#ffe28a}
+.footer{background:#030e1a}
+.footer-bottom{border-color:#ffffff20}
+.mobile-contact-bar{background:#071829;border-color:#294158;box-shadow:0 -8px 28px #0005}
+.mobile-contact-bar a{color:#eaf1f7}
+.mobile-contact-bar a:nth-child(2){background:#0f4b38;color:#b7f0d0}
+.mobile-contact-bar a:nth-child(3){background:#eac044;color:#071626}
+.floating-call{background:#e9c044;color:#071626!important}
+.floating-whatsapp{background:#168b55}
+.card{background:#0b1e31;border-color:#294158}
+.card input,.card select,.card textarea{background:#071829;border-color:#2a435a;color:#edf4fb}
+.card input::placeholder,.card textarea::placeholder{color:#71869a}
+.mobile-nav-panel a{border-bottom:1px solid #ffffff0b}
+@keyframes solar-grid-drift{from{background-position:0 0}to{background-position:76px 76px}}
+@keyframes solar-glow{0%,100%{opacity:.48;transform:scale(.96)}50%{opacity:.8;transform:scale(1.04)}}
+.hero-copy:before{content:"";position:absolute;z-index:-1;left:42%;top:13%;width:clamp(190px,24vw,340px);aspect-ratio:1;border:1px solid #f2c94c25;border-radius:50%;box-shadow:0 0 0 24px #f2c94c08,0 0 0 52px #f2c94c05,0 0 100px #f2c94c10;animation:solar-glow 8s ease-in-out infinite;pointer-events:none}
+.service-card,.sector-card,.process-card,.why-list>div,.faq-items details{transition:background .3s ease,border-color .3s ease,transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s ease}
+.service-card:hover .service-meta svg,.sector-card:hover .sector-top svg,.process-card:hover .process-icon svg{filter:drop-shadow(0 0 8px #f2c94c55)}
+.faq-items details[open]{background:#0d2237;padding-inline:14px;margin-inline:-14px}
+.contact-info-row>span{transition:transform .25s ease,background .25s ease}
+.contact-info-row:hover>span{transform:translateY(-3px);background:#1b3a55}
+@media(max-width:760px){.hero:after{background-size:48px 48px;opacity:.15}.hero-copy:before{left:30%;top:20%;width:190px}.hero-wash{background:linear-gradient(90deg,rgba(3,13,25,.97),rgba(5,22,40,.75)),linear-gradient(0deg,rgba(3,13,25,.6),transparent)}}
+@media(prefers-reduced-motion:reduce){.hero:after,.hero-copy:before{animation:none!important}}
