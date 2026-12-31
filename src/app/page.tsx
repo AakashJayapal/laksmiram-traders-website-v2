@@ -53,7 +53,7 @@ export default function Home(){
      <div className="hero-ctas"><a className="btn-primary" href="#contact">Discuss your requirement <ArrowUpRight size={17}/></a><a className="btn-underline" href="#solutions">Explore solutions <ArrowDown size={15}/></a></div>
      <div className="hero-local"><MapPin size={15}/><span>Based in Tiruvannamalai. Serving customers across Tamil Nadu.</span></div>
     </div>
-    <div className="hero-aside"><span className="aside-rule"/><span>Solar generation<br/>Power backup<br/>System integration</span></div>
+    <div className="hero-aside solar-cycle" aria-label="Solar energy day and night cycle"><div className="solar-cycle-head"><span>ENERGY, DAY & NIGHT</span><span className="cycle-live"><i/> LIVE CYCLE</span></div><div className="solar-scene"><div className="scene-sun"/><div className="scene-horizon"/><div className="scene-house"><span className="house-roof"/><span className="house-body"><i/><i/><b/></span></div><div className="scene-panel"><i/><i/><i/><i/></div><span className="scene-star star-one">✦</span><span className="scene-star star-two">✦</span></div><div className="cycle-status"><div className="cycle-day"><span className="cycle-indicator"/><b>Sunrise</b><small>Solar charging · Lights off</small></div><div className="cycle-night"><span className="cycle-indicator"/><b>Sunset</b><small>Battery backup · Lights on</small></div></div><div className="cycle-caption"><Sun size={14}/> Solar generation by day. Backup power after dark.</div></div>
    </div>
    <div className="hero-foot"><div className="wrap hero-foot-inner"><span>LAKSMIRAM TRADERS <b> / </b> SOLAR POWER SOLUTIONS</span><span>Explore what we do <ArrowDown size={14}/></span></div></div>
   </section>
