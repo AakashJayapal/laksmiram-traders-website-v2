@@ -478,8 +478,8 @@ h1,h2,h3,h4,.section-title,.hero h1,.feature-content h2{font-family:var(--font-d
 .scene-light-beam{position:absolute;z-index:3;left:16%;bottom:47px;width:75px;height:50px;background:radial-gradient(ellipse,#ffdc7a40,transparent 70%);opacity:0;animation:house-beam 14s ease-in-out infinite;transform:rotate(-18deg)}
 @keyframes sky-glow-cycle{0%,12%,90%,100%{opacity:.12}38%,60%{opacity:1}}
 @keyframes sun-ring{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.12);opacity:.85}}
-@keyframes house-window-glow{0%,12%,88%,100%{background:#344c56;box-shadow:none}34%,60%{background:#f8d47b;box-shadow:0 0 12px #ffd778}}
-@keyframes house-beam{0%,12%,86%,100%{opacity:0}35%,65%{opacity:.8}}
+@keyframes house-window-glow{0%,12%,88%,100%{background:#f8d47b;box-shadow:0 0 12px #ffd778}34%,60%{background:#344c56;box-shadow:none}}
+@keyframes house-beam{0%,12%,86%,100%{opacity:.8}35%,65%{opacity:0}}
 @keyframes battery-charge{0%,12%{height:3px;background:#6fd79b}38%,60%{height:22px;background:#6fd79b}90%,100%{height:3px;background:#6fd79b}}
 @media(max-width:1050px){.solar-cycle{width:330px;transform:perspective(900px) rotateY(-4deg)}}
 @media(max-width:760px){.hero-aside.solar-cycle{display:none}}
