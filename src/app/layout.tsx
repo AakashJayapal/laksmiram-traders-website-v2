@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     siteName: "Laksmiram Traders",
     locale: "en_IN",
     type: "website",
-    images: [{ url: "/og-cover.jpg", width: 1200, height: 630, alt: "Laksmiram Traders solar and power solutions" }],
+    images: [{ url: "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&h=630&q=85", width: 1200, height: 630, alt: "Solar panels for Laksmiram Traders" }],
   },
   twitter: {
     card: "summary_large_image",
