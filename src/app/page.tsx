@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowDown, ArrowRight, ArrowUpRight, BatteryCharging, Building2, Check, ChevronDown, Factory, Home, Layers3, MapPin, Menu, Phone, ShieldCheck, Sun, Zap, Cable, Settings2, ClipboardCheck, HardHat, Headset, Mail, MessageCircle, MoveUpRight, Sparkles } from "lucide-react";
+import { ArrowDown, ArrowUpRight, BatteryCharging, Building2, Check, ChevronDown, Factory, Home, Layers3, MapPin, Menu, Phone, ShieldCheck, Sun, Zap, Cable, Settings2, ClipboardCheck, HardHat, Headset, Mail, MessageCircle, Sparkles } from "lucide-react";
 import EnquiryForm from "@/components/enquiry-form";
 
 const phone = "tel:+918122277007";
@@ -34,7 +34,7 @@ const faqs = [
 function Eyebrow({children,light=false}:{children:React.ReactNode;light?:boolean}){return <p className={light?"eyebrow eyebrow-light":"eyebrow"}>{children}</p>}
 function SectionTitle({eyebrow,title,copy,light=false}:{eyebrow:string;title:string;copy:string;light?:boolean}){return <div className="section-intro"><Eyebrow light={light}>{eyebrow}</Eyebrow><h2 className={light?"section-title title-light":"section-title"}>{title}</h2><p className={light?"section-copy copy-light":"section-copy"}>{copy}</p></div>}
 export default function Home(){
- return <main>
+ return <main id="top">
   <div className="utility-bar"><div className="wrap utility-inner"><span><MapPin size={13}/> Tiruvannamalai, Tamil Nadu <i/> Serving across Tamil Nadu</span><a href={phone}><Phone size={13}/>{phoneDisplay}</a></div></div>
   <header className="header"><nav className="wrap nav" aria-label="Main navigation">
    <Link href="#" className="logo" aria-label="Laksmiram Traders home"><Image src="/laksmiram-logo.webp" alt="Laksmiram Traders" width={190} height={80} priority/></Link>
