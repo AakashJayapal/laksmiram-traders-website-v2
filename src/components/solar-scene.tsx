@@ -66,7 +66,7 @@ export default function SolarScene() {
       const roof = new THREE.Mesh(roofGeo, roofMat); roof.castShadow = true; scene.add(roof);
 
       const windowMat = new THREE.MeshStandardMaterial({ color: "#263b48", emissive: "#000000", emissiveIntensity: 0 });
-      const windows: THREE.Mesh[] = [];
+      const windows: import("three").Mesh[] = [];
       for (const x of [-1.65, -.55, .55]) {
         const w = new THREE.Mesh(new THREE.BoxGeometry(.48, .58, .055), windowMat);
         w.position.set(x, 1.48, .88); scene.add(w); windows.push(w);
