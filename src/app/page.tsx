@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowDown, ArrowUpRight, BatteryCharging, Building2, Check, ChevronDown, Factory, Home, Layers3, MapPin, Menu, Phone, ShieldCheck, Sun, Zap, Cable, Settings2, ClipboardCheck, HardHat, Headset, Mail, MessageCircle, Sparkles } from "lucide-react";
+import { ArrowDown, ArrowUpRight, BatteryCharging, Building2, Check, ChevronDown, Factory, Home as HomeIcon, Layers3, MapPin, Menu, Phone, ShieldCheck, Sun, Zap, Cable, Settings2, ClipboardCheck, HardHat, Headset, Mail, MessageCircle, Sparkles } from "lucide-react";
 import EnquiryForm from "@/components/enquiry-form";
 
 const phone = "tel:+918122277007";
@@ -13,7 +13,7 @@ const services = [
   { no:"04", icon:Settings2, title:"System integration", desc:"Guidance on system sizing, equipment compatibility, configuration and installation planning.", tags:["Planning","Integration"] },
 ];
 const segments = [
-  { icon:Home, title:"Residential", text:"Explore solar generation and backup options for independent homes and residential properties." },
+  { icon:HomeIcon, title:"Residential", text:"Explore solar generation and backup options for independent homes and residential properties." },
   { icon:Building2, title:"Commercial", text:"Consider energy solutions for offices, retail spaces, apartments, hotels and business premises." },
   { icon:Factory, title:"Industrial", text:"Review solar and power protection requirements for factories and industrial operations." },
   { icon:ShieldCheck, title:"Institutions", text:"Plan backup power options for hospitals, educational facilities and essential services." },
