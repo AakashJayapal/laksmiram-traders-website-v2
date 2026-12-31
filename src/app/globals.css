@@ -155,3 +155,27 @@ a{transition:color .2s ease,background-color .2s ease,border-color .2s ease,tran
 .card input,.card select,.card textarea{min-height:48px;border-radius:2px;border-color:#d7dfe4;background:#fff;color:var(--ink);font-size:13px}
 .card input:focus,.card select:focus,.card textarea:focus{outline:2px solid rgba(231,189,50,.32);outline-offset:1px;border-color:var(--gold-dark)}
 .card button{border-radius:2px}
+
+
+/* Refined enquiry action and restrained interaction details */
+.submit-text{display:inline-flex;align-items:center;justify-content:flex-start;gap:11px;width:auto;min-height:42px;padding:8px 0;border:0;border-bottom:1px solid var(--gold-dark);background:transparent;color:var(--navy);font:800 13px/1.2 Arial,Helvetica,sans-serif;cursor:pointer;transition:gap .22s ease,color .22s ease,border-color .22s ease}
+.submit-text:hover{gap:16px;color:var(--gold-dark);border-color:var(--navy)}
+.submit-text:focus-visible{outline:2px solid var(--gold-dark);outline-offset:5px}
+.submit-text:disabled{cursor:wait;opacity:.65}
+.submit-spinner{width:15px;height:15px;border:2px solid #d9dfe4;border-top-color:var(--gold-dark);border-radius:50%;animation:lt-spin .75s linear infinite}
+@keyframes lt-spin{to{transform:rotate(360deg)}}
+.solution-top svg,.application-icon svg,.process-top svg,.contact-detail>span svg,.why-points svg{transition:transform .28s ease,color .28s ease}
+.solution-card:hover .solution-top svg,.application-item:hover .application-icon svg,.process-item:hover .process-top svg{transform:translateY(-3px) scale(1.06);color:var(--gold-dark)}
+.application-icon{transition:background .25s ease,transform .25s ease}
+.application-item:hover .application-icon{background:#eee8d3;transform:translateY(-3px)}
+.contact-detail:hover>span{background:var(--navy);color:var(--gold)}
+.faq-list summary{transition:color .2s ease}
+.faq-list summary:hover{color:var(--gold-dark)}
+.faq-list summary span{transition:transform .25s ease}
+.card{transition:box-shadow .25s ease,border-color .25s ease}
+.card:focus-within{border-color:#c9b56b;box-shadow:0 20px 60px rgba(8,27,51,.1)}
+.hero-image{animation:hero-settle 1.2s ease-out both}
+@keyframes hero-settle{from{transform:scale(1.045);filter:saturate(.8)}to{transform:scale(1.015);filter:saturate(1)}}
+@media(prefers-reduced-motion:no-preference){.solution-card,.application-item,.process-item{animation:lt-rise .65s both;animation-timing-function:cubic-bezier(.2,.7,.2,1)}.solution-card:nth-child(2),.application-item:nth-child(2),.process-item:nth-child(2){animation-delay:.06s}.solution-card:nth-child(3),.application-item:nth-child(3),.process-item:nth-child(3){animation-delay:.12s}.solution-card:nth-child(4),.application-item:nth-child(4),.process-item:nth-child(4){animation-delay:.18s}}
+@keyframes lt-rise{from{opacity:.0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:760px){.submit-text{font-size:13px}.hero-image{animation:none}}
