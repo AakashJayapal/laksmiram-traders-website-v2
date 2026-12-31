@@ -2,21 +2,22 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowDown, ArrowUpRight, BatteryCharging, Building2, Check, ChevronDown, Factory, Home as HomeIcon, Layers3, MapPin, Menu, Phone, ShieldCheck, Sun, Zap, Cable, Settings2, ClipboardCheck, HardHat, Headset, Mail, MessageCircle, Sparkles } from "lucide-react";
 import EnquiryForm from "@/components/enquiry-form";
+import ThemeToggle from "@/components/theme-toggle";
 
 const phone = "tel:+918122277007";
 const phoneDisplay = "+91 81222 77007";
 const whatsapp = "https://wa.me/918122277007?text=Hello%20Laksmiram%20Traders%2C%20I%20would%20like%20to%20discuss%20a%20solar%20or%20power%20backup%20requirement.";
 const services = [
-  { no:"01", icon:Sun, title:"Solar power systems", desc:"Solar energy systems planned around your property, electricity usage and installation requirements.", tags:["Homes","Commercial","Industrial"] },
-  { no:"02", icon:BatteryCharging, title:"Solar UPS & battery backup", desc:"Backup configurations designed to support essential electrical loads when grid supply is interrupted.", tags:["Backup","Power continuity"] },
-  { no:"03", icon:Zap, title:"Industrial UPS", desc:"Power protection options for facilities where dependable electrical supply is important to operations.", tags:["Industrial","Critical loads"] },
-  { no:"04", icon:Settings2, title:"System integration", desc:"Guidance on system sizing, equipment compatibility, configuration and installation planning.", tags:["Planning","Integration"] },
+  { no:"01", image:"https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=900&q=85", icon:Sun, title:"Solar power systems", desc:"Solar energy systems planned around your property, electricity usage and installation requirements.", tags:["Homes","Commercial","Industrial"] },
+  { no:"02", image:"https://images.unsplash.com/photo-1620714223084-8fcace6b6b5a?auto=format&fit=crop&w=900&q=85", icon:BatteryCharging, title:"Solar UPS & battery backup", desc:"Backup configurations designed to support essential electrical loads when grid supply is interrupted.", tags:["Backup","Power continuity"] },
+  { no:"03", image:"https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=85", icon:Zap, title:"Industrial UPS", desc:"Power protection options for facilities where dependable electrical supply is important to operations.", tags:["Industrial","Critical loads"] },
+  { no:"04", image:"https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=900&q=85", icon:Settings2, title:"System integration", desc:"Guidance on system sizing, equipment compatibility, configuration and installation planning.", tags:["Planning","Integration"] },
 ];
 const segments = [
-  { icon:HomeIcon, title:"Residential", text:"Explore solar generation and backup options for independent homes and residential properties." },
-  { icon:Building2, title:"Commercial", text:"Consider energy solutions for offices, retail spaces, apartments, hotels and business premises." },
-  { icon:Factory, title:"Industrial", text:"Review solar and power protection requirements for factories and industrial operations." },
-  { icon:ShieldCheck, title:"Institutions", text:"Plan backup power options for hospitals, educational facilities and essential services." },
+  { image:"https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85", icon:HomeIcon, title:"Residential", text:"Explore solar generation and backup options for independent homes and residential properties." },
+  { image:"https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=85", icon:Building2, title:"Commercial", text:"Consider energy solutions for offices, retail spaces, apartments, hotels and business premises." },
+  { image:"https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&fit=crop&w=900&q=85", icon:Factory, title:"Industrial", text:"Review solar and power protection requirements for factories and industrial operations." },
+  { image:"https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?auto=format&fit=crop&w=900&q=85", icon:ShieldCheck, title:"Institutions", text:"Plan backup power options for hospitals, educational facilities and essential services." },
 ];
 const steps = [
   {icon:ClipboardCheck,no:"01",title:"Understand",text:"We learn about your location, usage pattern, site and power requirements."},
@@ -39,7 +40,7 @@ export default function Home(){
   <header className="header"><nav className="wrap nav" aria-label="Main navigation">
    <Link href="#" className="logo" aria-label="Laksmiram Traders home"><Image src="/laksmiram-logo.webp" alt="Laksmiram Traders" width={190} height={80} priority/></Link>
    <div className="nav-links"><a href="#solutions">Solutions</a><a href="#sectors">Who we serve</a><a href="#approach">Our process</a><a href="#about">About us</a><a href="#faq">FAQs</a></div>
-   <a href="#contact" className="nav-action">Talk to our team <ArrowUpRight size={16}/></a>
+   <div className="nav-tools"><ThemeToggle/><a href="#contact" className="nav-action">Talk to our team <ArrowUpRight size={16}/></a></div>
    <details className="mobile-nav"><summary aria-label="Open navigation"><Menu/></summary><div className="mobile-nav-panel"><a href="#solutions">Solutions</a><a href="#sectors">Who we serve</a><a href="#approach">Our process</a><a href="#about">About us</a><a href="#faq">FAQs</a><a href="#contact">Contact</a><a href={phone}>Call {phoneDisplay}</a></div></details>
   </nav></header>
 
@@ -67,12 +68,12 @@ export default function Home(){
 
   <section id="solutions" className="section solutions-section"><div className="wrap">
    <div className="section-head-row"><SectionTitle eyebrow="Our solutions" title="One partner for your energy requirements." copy="Explore our core solution areas. Each recommendation starts with understanding your site, usage and the equipment you need to support."/><div className="head-note">01 <span>/</span> SOLUTIONS</div></div>
-   <div className="service-grid">{services.map(s=><article className="service-card" key={s.no}><div className="service-meta"><span>{s.no}</span><s.icon size={26} strokeWidth={1.55}/></div><h3>{s.title}</h3><p>{s.desc}</p><div className="service-tags">{s.tags.map(t=><span key={t}>{t}</span>)}</div><a href="#contact" aria-label={"Enquire about "+s.title} className="service-link"><ArrowUpRight size={19}/></a></article>)}</div>
+   <div className="service-grid">{services.map(s=><article className="service-card" key={s.no}><div className="service-image"><Image src={s.image} alt={s.title} fill sizes="(max-width: 760px) 90vw, 25vw"/></div><div className="service-meta"><span>{s.no}</span><s.icon size={26} strokeWidth={1.55}/></div><h3>{s.title}</h3><p>{s.desc}</p><div className="service-tags">{s.tags.map(t=><span key={t}>{t}</span>)}</div><a href="#contact" aria-label={"Enquire about "+s.title} className="service-link"><ArrowUpRight size={19}/></a></article>)}</div>
   </div></section>
 
   <section id="sectors" className="section sectors-section"><div className="wrap">
    <SectionTitle eyebrow="Solutions by application" title="Different spaces. Different power needs." copy="The right system depends on how a building or facility uses electricity. Start with the application that best describes your requirement."/>
-   <div className="sector-grid">{segments.map((s,i)=><a className="sector-card" href="#contact" key={s.title}><div className="sector-top"><span>0{i+1}</span><s.icon size={27}/></div><h3>{s.title}</h3><p>{s.text}</p><span className="sector-more">Discuss your needs <ArrowUpRight size={15}/></span></a>)}</div>
+   <div className="sector-grid">{segments.map((s,i)=><a className="sector-card" href="#contact" key={s.title}><div className="sector-image"><Image src={s.image} alt={s.title+" energy solutions"} fill sizes="(max-width: 760px) 90vw, 25vw"/></div><div className="sector-top"><span>0{i+1}</span><s.icon size={27}/></div><h3>{s.title}</h3><p>{s.text}</p><span className="sector-more">Discuss your needs <ArrowUpRight size={15}/></span></a>)}</div>
   </div></section>
 
   <section id="about" className="about-section"><div className="about-visual"><Image src="https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1500&q=88" alt="Rooftop solar panels in a commercial setting" fill sizes="(max-width: 800px) 100vw, 50vw" className="image-cover"/><div className="image-label"><span>LT</span><div><b>LAKSMIRAM TRADERS</b><small>Tiruvannamalai, Tamil Nadu</small></div></div></div><div className="about-content"><Eyebrow>About Laksmiram Traders</Eyebrow><h2 className="section-title">Practical energy solutions, built around your needs.</h2><p className="section-copy">Laksmiram Traders provides complete solar energy and power backup solutions for residential, commercial and industrial requirements.</p><p className="section-copy">Based in Tiruvannamalai, we work with customers across Tamil Nadu to understand their applications, discuss suitable systems and plan practical configurations.</p><div className="about-checks"><span><Check/> Requirement-led discussions</span><span><Check/> Solar and backup solutions</span><span><Check/> Residential to industrial applications</span></div><a className="inline-link" href="#contact">Speak with our team <ArrowUpRight size={16}/></a></div></section>
