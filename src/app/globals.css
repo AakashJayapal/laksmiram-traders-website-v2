@@ -1512,3 +1512,30 @@ html[data-theme="light"] .floating-contact-icons .floating-whatsapp svg,
  .hero-reimagined h1 em{color:#AFCBFF!important}
  .hero-reimagined .hero-lead{color:#E0EAF8!important}
 }
+
+/* Feature banner — electric-blue brand treatment (From sunlight to certainty) */
+.feature-band{
+ background:#071B35!important;
+ color:#F8FAFF!important;
+}
+.feature-band .feature-image{
+ filter:saturate(.72) contrast(1.08)!important;
+}
+.feature-band .feature-overlay{
+ background:linear-gradient(100deg,rgba(4,20,43,.97) 0%,rgba(8,43,91,.91) 58%,rgba(12,61,125,.78) 100%)!important;
+}
+.feature-band .feature-content .eyebrow{color:#AFCBFF!important}
+.feature-band .feature-content h2{color:#FFFFFF!important}
+.feature-band .feature-content h2 em{color:#AFCBFF!important}
+.feature-band .feature-content>p:not(.eyebrow){color:#E1EBFA!important}
+.feature-band .feature-content .btn-primary{
+ background:#1769FF!important;border-color:#1769FF!important;color:#FFFFFF!important;
+}
+.feature-band .feature-content .btn-primary:hover{
+ background:#0F55D6!important;border-color:#0F55D6!important;
+}
+@media(max-width:760px){
+ .feature-band .feature-overlay{
+  background:linear-gradient(100deg,rgba(4,20,43,.97),rgba(8,43,91,.88))!important;
+ }
+}
