@@ -1153,3 +1153,13 @@ h1,h2,h3,h4,.section-title,.hero-reimagined h1,.feature-content h2,.service-card
  .hero-reimagined .hero-eyebrow{color:var(--brand-primary)!important}
  .contact-section .contact-info-row small{color:#9B482D!important}
 }
+
+/* Restore desktop hover flip; touch devices flip on tap */
+.service-card{perspective:1200px;cursor:pointer}
+.service-card-inner{transform-style:preserve-3d;transition:transform .72s cubic-bezier(.2,.72,.2,1)!important}
+.service-card:hover .service-card-inner,.service-card:focus-within .service-card-inner,.service-card.is-flipped .service-card-inner{transform:rotateY(180deg)!important}
+.service-card-face{backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.service-card-front{z-index:2}
+.service-card-back{z-index:1}
+@media(hover:none){.service-card:hover .service-card-inner{transform:none!important}.service-card.is-flipped .service-card-inner{transform:rotateY(180deg)!important}}
+@media(prefers-reduced-motion:reduce){.service-card-inner{transition:none!important}}
