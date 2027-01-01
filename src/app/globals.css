@@ -1603,3 +1603,9 @@ html[data-theme="light"] .footer .footer-bottom,
 .footer .footer-phone{color:#FFFFFF!important}
 .footer .footer-bottom{color:#DCE7F5!important}
 .footer .footer-bottom a{color:#FFFFFF!important}
+
+/* Brighten the hero's copper editorial accent for stronger contrast */
+.hero-reimagined .hero-copy h1 em{
+ color:#F08A68!important;
+ text-shadow:0 2px 18px rgba(196,94,59,.10)!important;
+}
