@@ -1539,3 +1539,21 @@ html[data-theme="light"] .floating-contact-icons .floating-whatsapp svg,
   background:linear-gradient(100deg,rgba(4,20,43,.97),rgba(8,43,91,.88))!important;
  }
 }
+
+/* Restore approved light homepage hero: architectural solar visual + navy/copper typography */
+.hero-reimagined{background:#EEF3FA!important;color:#102B50!important;min-height:650px!important}
+.hero-reimagined .hero-bg{opacity:.10!important;filter:saturate(.55)!important}
+.hero-reimagined .hero-wash{background:radial-gradient(circle at 52% 43%,rgba(255,255,255,.92),rgba(238,243,250,.78) 34%,rgba(226,236,249,.92) 100%)!important}
+.hero-reimagined .hero-layout{min-height:570px!important}
+.hero-reimagined .hero-eyebrow{color:#1769FF!important}
+.hero-reimagined .live-dot{background:#C45E3B!important;box-shadow:0 0 0 5px rgba(196,94,59,.12)!important}
+.hero-reimagined .hero-copy h1{color:#102B50!important}
+.hero-reimagined .hero-copy h1 em{color:#C45E3B!important}
+.hero-reimagined .hero-lead{color:#526A86!important}
+.hero-reimagined .hero-ctas .btn-primary{background:#1769FF!important;border-color:#1769FF!important;color:#fff!important}
+.hero-reimagined .hero-ctas .btn-primary:hover{background:#1049B4!important;border-color:#1049B4!important}
+.hero-reimagined .hero-ctas .btn-underline{color:#102B50!important;border-color:#C45E3B!important}
+.hero-reimagined .hero-local,.hero-reimagined .hero-local svg,.hero-reimagined .hero-visual-note,.hero-reimagined .hero-visual-note span{color:#526A86!important}
+.hero-reimagined .hero-foot{background:#102B50!important;color:#EAF1FF!important}
+.hero-reimagined .hero-foot-inner b{color:#AFCBFF!important}
+@media(max-width:760px){.hero-reimagined{background:#EEF3FA!important;min-height:auto!important}.hero-reimagined .hero-wash{background:linear-gradient(135deg,#F5F7FB,#E5EDF9)!important}.hero-reimagined .hero-layout{min-height:0!important}.hero-reimagined .hero-copy h1{color:#102B50!important}.hero-reimagined .hero-copy h1 em{color:#C45E3B!important}.hero-reimagined .hero-lead{color:#526A86!important}}
