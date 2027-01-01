@@ -1411,3 +1411,31 @@ body,main{color:#102B50}
  .hero-reimagined h1 em{color:#C45E3B!important}
  .nav-links a{color:#102B50!important}
 }
+
+/* Final correction for the Why Work With Us section and WhatsApp brand icon */
+html[data-theme="light"] .why-section,
+.why-section{color:#102B50!important}
+html[data-theme="light"] .why-section .section-title,
+html[data-theme="light"] .why-section h2,
+html[data-theme="light"] .why-section .title-light,
+.why-section .section-title,
+.why-section h2,
+.why-section .title-light{color:#102B50!important}
+html[data-theme="light"] .why-section .eyebrow,
+.why-section .eyebrow{color:#C45E3B!important}
+html[data-theme="light"] .why-section .section-copy,
+html[data-theme="light"] .why-section .copy-light,
+.why-section .section-copy,
+.why-section .copy-light{color:#526A86!important}
+html[data-theme="light"] .why-section .btn-light,
+.why-section .btn-light{color:#1769FF!important;border-color:#C45E3B!important}
+html[data-theme="light"] .why-section .btn-light:hover,
+.why-section .btn-light:hover{color:#C45E3B!important}
+html[data-theme="light"] .why-section .why-list b,
+.why-section .why-list b{color:#102B50!important}
+html[data-theme="light"] .why-section .why-list small,
+.why-section .why-list small{color:#526A86!important}
+html[data-theme="light"] .floating-contact-icons .floating-whatsapp,
+.floating-contact-icons .floating-whatsapp{background:#25D366!important;color:#fff!important}
+html[data-theme="light"] .floating-contact-icons .floating-whatsapp svg,
+.floating-contact-icons .floating-whatsapp svg{color:#fff!important;stroke:#fff!important}
