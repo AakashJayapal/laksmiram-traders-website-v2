@@ -1459,3 +1459,24 @@ html[data-theme="light"] .floating-contact-icons .floating-whatsapp svg,
 .service-card .service-back-return{color:#AFCBFF!important}
 .service-card-back .service-back-tags span,
 .service-card .service-back-tags span{border-color:rgba(255,255,255,.28)!important;color:#FFFFFF!important}
+
+/* Fill the unused contact-info row with the helpful enquiry prompt */
+.contact-info .contact-info-note{
+  grid-column:1/-1!important;
+  width:100%!important;
+  max-width:none!important;
+  min-height:66px!important;
+  display:flex!important;
+  align-items:center!important;
+  gap:14px!important;
+  padding:18px 22px!important;
+  box-sizing:border-box!important;
+}
+.contact-info .contact-info-note p{
+  margin:0!important;
+  max-width:none!important;
+  line-height:1.65!important;
+}
+@media(max-width:600px){
+ .contact-info .contact-info-note{min-height:0!important;padding:16px!important}
+}
