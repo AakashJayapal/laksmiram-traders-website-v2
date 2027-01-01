@@ -88,16 +88,16 @@ export default function SolarScene() {
 
       // Tall glazing, dark slim frames and warm interior surfaces
       const glassWindow=new T.MeshPhysicalMaterial({color:"#254b5d",metalness:.22,roughness:.12,transparent:true,opacity:.9,emissive:"#000000"});
-      const frame=mat("#26343b",.38,.5);
+      const windowFrameMat=mat("#26343b",.38,.5);
       const windows:import("three").Mesh[]=[];
       for(const x of [-1.9,-.65,.6]){
-        addBox(.94,1.45,.12,x,1.75,1.77,frame);
+        addBox(.94,1.45,.12,x,1.75,1.77,windowFrameMat);
         const pane=addBox(.79,1.29,.035,x,1.75,1.84,glassWindow,false); windows.push(pane);
-        addBox(.035,1.32,.045,x,1.75,1.87,frame,false);
-        addBox(.82,.035,.045,x,1.75,1.87,frame,false);
+        addBox(.035,1.32,.045,x,1.75,1.87,windowFrameMat,false);
+        addBox(.82,.035,.045,x,1.75,1.87,windowFrameMat,false);
       }
       const doorMat=mat("#6c5140",.48);
-      addBox(.88,2.15,.12,2.05,1.38,1.78,frame);
+      addBox(.88,2.15,.12,2.05,1.38,1.78,windowFrameMat);
       addBox(.72,1.98,.05,2.05,1.38,1.87,doorMat);
       const handle=new T.Mesh(new T.SphereGeometry(.045,12,12),mat("#d9b86b",.25,.8));handle.position.set(2.31,1.35,1.92);scene.add(handle);
       addBox(1.2,.18,.55,2.05,.3,2.12,mat("#9b9f9b",.8));
