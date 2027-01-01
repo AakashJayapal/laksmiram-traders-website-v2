@@ -1373,3 +1373,41 @@ html,body{color:#102B50}
  .hero-reimagined .hero-foot{background:#102B50!important}
  .contact-section,.sectors-section{background:#EAF1FF!important}
 }
+
+/* Brand-colour text pass: eliminate remaining green typography and icon states */
+:root{--brand-primary:#1769FF;--brand-accent:#C45E3B;--brand-ink:#102B50;--brand-muted:#526A86}
+body,main{color:#102B50}
+.hero-reimagined h1,.hero-reimagined h1 em{color:#102B50!important}
+.hero-reimagined h1 em{color:#C45E3B!important}
+.hero-reimagined .hero-lead,.section-copy,.story-section .section-copy,
+.about-content .section-copy,.why-section .section-copy,.contact-section .section-copy,
+.contact-info-note p,.faq-items details>p,.service-card-description,.sector-card p,
+.process-card p,.footer-brand small,.footer-contact span{color:#526A86!important}
+.eyebrow,.section-eyebrow,.hero-eyebrow,.contact-info-row small,
+.footer-col>b,.head-note,.service-flip-hint,.service-card-front .service-meta,
+.sector-top,.sector-more,.inline-link{color:#C45E3B!important}
+.section-title,.hero-reimagined .section-title,.story-section .section-title,
+.about-content .section-title,.contact-intro .section-title,.why-section .section-title,
+.service-card-title,.sector-card h3,.process-card h3,.faq-items summary,
+.contact-info-row b,.contact-info-row a,.contact-callout>a,.enquiry-heading h3,
+.field,.footer-brand p,.footer-phone{color:#102B50!important}
+.process-icon,.process-icon svg,.service-card-front .service-meta svg,
+.sector-top svg,.about-checks svg,.contact-info-row>span svg,
+.contact-callout>a svg,.faq-items summary svg{color:#C45E3B!important;stroke:currentColor!important}
+.nav-links a,.nav-links a:visited{color:#102B50!important}
+.nav-links a:hover,.nav-links a:focus-visible,.footer a:hover{color:#1769FF!important}
+.footer-col a,.footer-bottom a{color:#D7E4F5!important}
+.hero-local,.hero-visual-note,.hero-visual-note span{color:#526A86!important}
+.hero-local svg,.hero-visual-note svg{color:#1769FF!important}
+.why-list b{color:#102B50!important}
+.why-list small{color:#526A86!important}
+.contact-section .field,.contact-section .field label{color:#102B50!important}
+.contact-section .field-control,.contact-section .field select{color:#102B50!important}
+.contact-section .field-control::placeholder{color:#71839A!important}
+.form-success{color:#1769FF!important}
+.form-error,.form-status-error{color:#A94E31!important}
+@media(max-width:760px){
+ .hero-reimagined h1{color:#102B50!important}
+ .hero-reimagined h1 em{color:#C45E3B!important}
+ .nav-links a{color:#102B50!important}
+}
