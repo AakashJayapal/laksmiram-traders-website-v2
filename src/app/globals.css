@@ -1480,3 +1480,35 @@ html[data-theme="light"] .floating-contact-icons .floating-whatsapp svg,
 @media(max-width:600px){
  .contact-info .contact-info-note{min-height:0!important;padding:16px!important}
 }
+
+/* Hero campaign banner: replace the remaining forest-green treatment with electric-blue */
+.hero-reimagined{background:#071B35!important;color:#F8FAFF!important}
+.hero-reimagined .hero-bg{opacity:.42!important;filter:saturate(.72) contrast(1.12)!important}
+.hero-reimagined .hero-wash{
+ background:
+ linear-gradient(90deg,rgba(5,24,52,.97) 0%,rgba(8,42,88,.91) 54%,rgba(12,57,112,.72) 100%),
+ linear-gradient(0deg,rgba(5,24,52,.48),transparent 52%)!important;
+}
+.hero-reimagined .hero-eyebrow{color:#BBD4FF!important}
+.hero-reimagined .live-dot{background:#58A0FF!important;box-shadow:0 0 0 5px rgba(88,160,255,.2)!important}
+.hero-reimagined h1{color:#FFFFFF!important}
+.hero-reimagined h1 em{color:#AFCBFF!important}
+.hero-reimagined .hero-lead{color:#E0EAF8!important}
+.hero-reimagined .btn-primary{
+ background:#1769FF!important;border-color:#1769FF!important;color:#FFFFFF!important;
+ box-shadow:0 14px 32px rgba(0,0,0,.22)!important;
+}
+.hero-reimagined .btn-primary:hover{background:#0F55D6!important;border-color:#0F55D6!important}
+.hero-reimagined .btn-underline{color:#FFFFFF!important;border-color:#AFCBFF!important}
+.hero-reimagined .hero-local,.hero-reimagined .hero-local svg{color:#D4E3F8!important}
+.hero-visual-note,.hero-visual-note span:last-child{color:#D4E3F8!important}
+.hero-reimagined .hero-foot{background:#06152B!important;color:#EAF2FF!important}
+.hero-reimagined .hero-foot-inner b{color:#8DB8FF!important}
+@media(max-width:760px){
+ .hero-reimagined .hero-wash{
+  background:linear-gradient(90deg,rgba(5,24,52,.96),rgba(8,42,88,.88))!important;
+ }
+ .hero-reimagined h1{color:#FFFFFF!important}
+ .hero-reimagined h1 em{color:#AFCBFF!important}
+ .hero-reimagined .hero-lead{color:#E0EAF8!important}
+}
