@@ -1183,3 +1183,16 @@ h1,h2,h3,h4,.section-title,.hero-reimagined h1,.feature-content h2,.service-card
  .contact-info{grid-template-columns:1fr;gap:20px!important}
  .contact-info-note{grid-column:auto}
 }
+
+/* Remove the pale green strip behind process-step icons and numbers */
+.process-card .process-icon,
+html[data-theme="light"] .process-card .process-icon{
+  background:transparent!important;
+  background-color:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  padding:0!important;
+  color:var(--brand-accent)!important;
+}
+.process-card .process-icon span{color:#789078!important}
