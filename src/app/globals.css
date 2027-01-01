@@ -1304,3 +1304,72 @@ html,body{color:#102B50}
 .process-card .process-icon span{color:#71869A!important}
 .process-card h3{color:#102B50!important}.process-card p{color:#596E80!important}
 .floating-contact-icons .floating-call{background:#F6F3EC!important;color:#1769FF!important}
+
+/* Electric-blue cleanup: remove residual forest/leaf colours across all sections */
+:root{
+ --navy:#102B50;
+ --gold:#C45E3B;
+ --gold-2:#C45E3B;
+ --forest:#1769FF;
+ --forest-deep:#1049B4;
+ --leaf:#8DB8FF;
+ --ink:#102B50;
+ --muted:#526A86;
+ --sage:#EAF1FF;
+ --line:#D5E0EF;
+}
+.utility-inner,.utility-inner a,.utility-inner span{color:#fff!important}
+.utility-inner{background:#1254C8!important}
+.header,.header nav{background:#F6F3EC!important}
+.hero-reimagined,.hero-reimagined .hero-wash{background-color:#F0F4FA!important}
+.hero-reimagined .hero-wash{background-image:linear-gradient(90deg,rgba(246,248,251,.98),rgba(235,242,250,.93) 53%,rgba(220,233,250,.78))!important}
+.hero-reimagined .hero-eyebrow,.hero-reimagined .hero-local,.hero-visual-note,.hero-visual-note span:last-child{color:#1254C8!important}
+.hero-reimagined .hero-foot,.feature-band,.manifesto-strip{background:#102B50!important}
+.hero-reimagined .hero-foot-inner b,.feature-content .eyebrow,.feature-content h2 em{color:#AFCBFF!important}
+.hero-reimagined .btn-underline,.feature-content .btn-underline{color:#1254C8!important;border-color:#C45E3B!important}
+.solutions-section,.process-section,.faq-section{background:#F7F8FA!important}
+.sectors-section,.contact-section{background:#EAF1FF!important}
+.service-card-front .service-tags>span,.sector-card .sector-tags span{background:#F5E7E0!important;color:#82432E!important}
+.sector-card,.process-card,.service-card-front{background:#FFFDF8!important}
+.sector-card h3,.service-card-title,.process-card h3,.faq-items summary{color:#102B50!important}
+.sector-card p,.service-card-description,.process-card p,.faq-items details>p{color:#526A86!important}
+.sector-card .sector-top svg,.sector-card .sector-top span,.service-card-front .service-meta svg,.service-flip-hint{color:#C45E3B!important}
+.process-card .process-icon{background:transparent!important;color:#C45E3B!important}
+.process-card .process-icon span{color:#71869A!important}
+.story-section{background:#F7F8FA!important}
+.story-section .about-content .section-title{color:#102B50!important}
+.about-checks svg,.inline-link{color:#C45E3B!important}
+.why-section{background:linear-gradient(135deg,#EAF1FF,#F4F6FA)!important;color:#102B50!important}
+.why-section .eyebrow,.why-section .section-title{color:#102B50!important}
+.why-section .section-copy,.why-list small{color:#526A86!important}
+.why-list,.why-list>div{border-color:#C8D8F2!important}
+.why-list>div>span{background:#F5E7E0!important;color:#A94E31!important}
+.why-list b{color:#102B50!important}
+.faq-items,.faq-items details{border-color:#D5E0EF!important}
+.faq-items summary svg{color:#1769FF!important;stroke:#1769FF!important}
+.faq-items details[open]{background:#FFFDF8!important}
+.contact-section{background:#EAF1FF!important}
+.contact-info-row>span{background:#F5E7E0!important;color:#A94E31!important;border-color:#E8C9BB!important}
+.contact-info-row small{color:#A94E31!important}
+.contact-info-row b,.contact-info-row a{color:#102B50!important}
+.contact-info-note{background:#FFFDF8!important;color:#C45E3B!important;border-color:#D2DDF0!important}
+.contact-info-note svg{color:#C45E3B!important}
+.enquiry-card{background:#FFFDF8!important;border-color:#D2DDF0!important}
+.field-control,.field select{color:#102B50!important;border-color:#CBD8EB!important}
+.field-control:focus-within,.field select:focus{border-color:#1769FF!important;box-shadow:0 0 0 3px rgba(23,105,255,.14)!important}
+.submit-text,.nav-action{background:#1769FF!important;border-color:#1769FF!important;color:#fff!important}
+.submit-text:hover,.nav-action:hover{background:#1049B4!important;border-color:#1049B4!important}
+.footer{background:#102B50!important;color:#F6F3EC!important}
+.footer-col>b,.footer-contact>a:last-child{color:#AFCBFF!important}
+.footer-col a,.footer-brand small,.footer-contact span,.footer-bottom{color:#D7E4F5!important}
+.footer-col a:hover{color:#fff!important}
+.floating-contact-icons .floating-whatsapp{background:#1769FF!important;color:#fff!important}
+.floating-contact-icons .floating-call{background:#FFFDF8!important;color:#1769FF!important;border-color:#C9D8F2!important}
+.mobile-contact-bar{background:#FFFDF8!important;border-color:#D5E0EF!important}
+.mobile-contact-bar a{color:#102B50!important}
+.mobile-contact-bar a:nth-child(2){background:#EAF1FF!important;color:#1769FF!important}
+.mobile-contact-bar a:nth-child(3){background:#1769FF!important;color:#fff!important}
+@media(max-width:760px){
+ .hero-reimagined .hero-foot{background:#102B50!important}
+ .contact-section,.sectors-section{background:#EAF1FF!important}
+}
