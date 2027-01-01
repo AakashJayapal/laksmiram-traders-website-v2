@@ -1252,3 +1252,55 @@ html,body{background:#F6F3EC;color:#18334A}
  .hero-reimagined .hero-eyebrow{color:#173B5E!important}
  .contact-section .contact-info-row b,.contact-section .contact-info-row a{color:#173B5E!important}
 }
+
+/* Final brand unification: electric blue replaces every legacy green treatment */
+:root{
+ --brand-primary:#1769FF;
+ --brand-accent:#C45E3B;
+ --brand-surface:#F6F3EC;
+ --brand-soft:#EAF1FF;
+ --brand-ink:#102B50;
+}
+html,body{color:#102B50}
+.utility-bar,.topbar,.announcement-bar{background:#1254C8!important;color:#fff!important}
+.utility-bar a,.utility-bar span,.topbar a,.topbar span,.announcement-bar a,.announcement-bar span{color:#fff!important}
+.utility-bar svg,.topbar svg,.announcement-bar svg{color:#AFCBFF!important}
+.header{border-bottom-color:rgba(23,105,255,.18)!important}
+.nav-links a{color:#1254C8!important}
+.nav-links a:after{background:#C45E3B!important}
+.nav-links a:hover,.nav-links a:focus-visible{color:#C45E3B!important}
+.nav-action,.hero-reimagined .btn-primary,.submit-text{background:#1769FF!important;border-color:#1769FF!important;color:#fff!important}
+.nav-action:hover,.hero-reimagined .btn-primary:hover,.submit-text:hover{background:#C45E3B!important;border-color:#C45E3B!important;color:#fff!important}
+.hero-reimagined h1,.section-title,.contact-intro .section-title,.why-section .section-title{color:#102B50!important}
+.hero-reimagined h1 em{color:#C45E3B!important}
+.hero-reimagined .hero-eyebrow,.hero-reimagined .hero-local,.hero-visual-note{color:#1254C8!important}
+.live-dot{background:#C45E3B!important;box-shadow:0 0 0 5px rgba(196,94,59,.14)!important}
+.eyebrow,.head-note,.inline-link,.sector-more{color:#A94E31!important}
+.manifesto-strip,.hero-reimagined .hero-foot,.footer{background:#102B50!important}
+.manifesto-inner b,.footer-col>b,.footer-contact>a:last-child{color:#E9A184!important}
+.service-card-front .service-meta,.service-card-front .service-meta svg,.service-flip-hint,.sector-top span,.sector-top svg,.process-icon,.about-checks svg,.contact-info-row>span{color:#C45E3B!important}
+.service-card-front .service-tags>span{background:#F5E7E0!important;color:#82432E!important}
+.service-card-back{background:linear-gradient(145deg,#1769FF 0%,#1049B4 72%)!important}
+.service-card-back>svg,.service-card-back .service-link{color:#FFE0D4!important;border-color:#FFE0D4!important}
+.why-section{background:linear-gradient(135deg,#EAF1FF,#F3F5F8)!important}
+.why-section .eyebrow{color:#A94E31!important}
+.why-section .section-title{color:#102B50!important}
+.why-section .section-copy{color:#526A86!important}
+.why-list,.why-list>div{border-color:#C8D8F2!important}
+.why-list>div>span{background:#F5E7E0!important;color:#A94E31!important}
+.why-list b{color:#102B50!important}.why-list small{color:#526A86!important}
+.contact-section{background:#EAF1FF!important}
+.contact-section .eyebrow,.contact-section .contact-info-row small{color:#A94E31!important}
+.contact-section .section-title,.contact-section .contact-info-row b,.contact-section .contact-info-row a{color:#102B50!important}
+.contact-section .section-copy,.contact-section .contact-info-note p{color:#526A86!important}
+.contact-section .contact-info-row>span{background:#F5E7E0!important;border-color:#E8C9BB!important;color:#A94E31!important}
+.contact-section .contact-info-note,.contact-section .contact-callout,.contact-section .enquiry-card{background:#FFFDF8!important;border-color:#D2DDF0!important}
+.contact-section .contact-info-note svg{color:#C45E3B!important}
+.contact-section .field-control,.contact-section .field select{color:#102B50!important;border-color:#CBD8EB!important}
+.contact-section .field-control:focus-within,.contact-section .field select:focus{border-color:#1769FF!important;box-shadow:0 0 0 3px rgba(23,105,255,.14)!important}
+.contact-section .submit-text{background:#1769FF!important;color:#fff!important}
+.process-card{background:#fffdf8!important;border-color:#D6DFE5!important}
+.process-card .process-icon{background:transparent!important;color:#C45E3B!important}
+.process-card .process-icon span{color:#71869A!important}
+.process-card h3{color:#102B50!important}.process-card p{color:#596E80!important}
+.floating-contact-icons .floating-call{background:#F6F3EC!important;color:#1769FF!important}
