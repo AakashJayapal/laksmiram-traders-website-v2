@@ -17,7 +17,7 @@ export default function SolutionCard({ solution, iconKey }: { solution: Solution
   const Icon = iconKey === "01" ? Sun : iconKey === "02" ? BatteryCharging : iconKey === "03" ? Zap : Settings2;
 
   return (
-    <article className={`service-card${flipped ? " is-flipped" : ""}`}>
+    <article className={`service-card${flipped ? " is-flipped" : ""}`} onMouseEnter={() => setFlipped(true)} onMouseLeave={() => setFlipped(false)}>
       <div className="service-card-inner">
         <button
           type="button"
