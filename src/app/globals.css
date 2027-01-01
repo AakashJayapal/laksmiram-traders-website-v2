@@ -682,3 +682,17 @@ html[data-theme="light"] .why-section .btn-light:hover{
   color:#8a6815!important;
 }
 html[data-theme="light"] .why-section .btn-light svg{color:currentColor}
+
+
+/* Keep solution-card gutters identical to their section background */
+html[data-theme="light"] .solutions-section .service-grid{
+  background:#f4f6f8!important;
+  border:0!important;
+  gap:18px!important;
+}
+html:not([data-theme="light"]) .solutions-section .service-grid{
+  background:#091b2d!important;
+  border:0!important;
+  gap:18px!important;
+}
+.service-card-inner{box-shadow:0 8px 24px #071b3312}
