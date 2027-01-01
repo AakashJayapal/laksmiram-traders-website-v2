@@ -1439,3 +1439,23 @@ html[data-theme="light"] .floating-contact-icons .floating-whatsapp,
 .floating-contact-icons .floating-whatsapp{background:#25D366!important;color:#fff!important}
 html[data-theme="light"] .floating-contact-icons .floating-whatsapp svg,
 .floating-contact-icons .floating-whatsapp svg{color:#fff!important;stroke:#fff!important}
+
+/* Solution-card hover face: keep CTA aligned with electric-blue / copper identity */
+.service-card-back .service-link,
+.service-card .service-link{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  gap:10px!important;background:#1769FF!important;border:1px solid #1769FF!important;
+  color:#FFFFFF!important;border-radius:2px!important;padding:13px 16px!important;
+  font-weight:700!important;box-shadow:none!important;text-decoration:none!important;
+}
+.service-card-back .service-link svg,
+.service-card .service-link svg{color:#FFFFFF!important;stroke:#FFFFFF!important}
+.service-card-back .service-link:hover,
+.service-card .service-link:hover{
+  background:#1049B4!important;border-color:#1049B4!important;color:#FFFFFF!important;
+  transform:translateY(-2px)!important;
+}
+.service-card-back .service-back-return,
+.service-card .service-back-return{color:#AFCBFF!important}
+.service-card-back .service-back-tags span,
+.service-card .service-back-tags span{border-color:rgba(255,255,255,.28)!important;color:#FFFFFF!important}
