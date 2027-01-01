@@ -71,7 +71,7 @@ export default function Home(){
 
   <section id="solutions" className="section solutions-section"><div className="wrap">
    <div className="section-head-row"><SectionTitle eyebrow="Our solutions" title="One partner for your energy requirements." copy="Explore our core solution areas. Each recommendation starts with understanding your site, usage and the equipment you need to support."/><div className="head-note">01 <span>/</span> SOLUTIONS</div></div>
-   <div className="service-grid">{services.map(s=><SolutionCard key={s.no} solution={s}/>)}</div>
+   <div className="service-grid">{services.map(s=><SolutionCard key={s.no} solution={{no:s.no,image:s.image,title:s.title,desc:s.desc,tags:s.tags}} iconKey={s.no}/>)}</div>
   </div></section>
 
   <section id="sectors" className="section sectors-section"><div className="wrap">
