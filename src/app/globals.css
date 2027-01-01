@@ -670,3 +670,15 @@ html[data-theme="light"] .service-card-back>p{color:#c4d0da!important}
 @media(max-width:1050px){.service-card,.service-card-inner,.service-card-face{min-height:390px}}
 @media(max-width:760px){.service-card,.service-card-inner,.service-card-face{min-height:390px}.service-card-front h3{margin-top:21px}}
 @media(max-width:420px){.service-card,.service-card-inner,.service-card-face{min-height:375px}}
+
+
+/* Light-theme contrast for the Why Work With Us section */
+html[data-theme="light"] .why-section .eyebrow{color:#765b12!important}
+html[data-theme="light"] .why-section .btn-light{
+  color:#17314a!important;
+  border-bottom-color:#98751a;
+}
+html[data-theme="light"] .why-section .btn-light:hover{
+  color:#8a6815!important;
+}
+html[data-theme="light"] .why-section .btn-light svg{color:currentColor}
