@@ -654,3 +654,19 @@ html[data-theme="light"] .footer-contact>a:last-child{color:#98751a}
 html[data-theme="light"] .footer-bottom{color:#718092;border-color:#cbd6de}
 html[data-theme="light"] .footer-bottom a{color:#263b50}
 html[data-theme="light"] .footer-bottom a:hover{color:#98751a}
+
+
+/* Solution card polish: prevent clipped content and preserve back-face contrast */
+.service-card,.service-card-inner,.service-card-face{min-height:405px}
+.service-card-front{padding-bottom:26px}
+.service-card-front h3{margin-top:25px}
+.service-card-front>p{line-height:1.75}
+.service-card-front .service-tags{margin-top:14px}
+.service-card-back h3{color:#fff!important}
+.service-card-back>p{color:#c4d0da!important}
+.service-card-back .service-back-no{color:#f2d16c}
+html[data-theme="light"] .service-card-back h3{color:#fff!important}
+html[data-theme="light"] .service-card-back>p{color:#c4d0da!important}
+@media(max-width:1050px){.service-card,.service-card-inner,.service-card-face{min-height:390px}}
+@media(max-width:760px){.service-card,.service-card-inner,.service-card-face{min-height:390px}.service-card-front h3{margin-top:21px}}
+@media(max-width:420px){.service-card,.service-card-inner,.service-card-face{min-height:375px}}
