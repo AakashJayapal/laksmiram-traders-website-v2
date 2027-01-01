@@ -1196,3 +1196,59 @@ html[data-theme="light"] .process-card .process-icon{
   color:var(--brand-accent)!important;
 }
 .process-card .process-icon span{color:#789078!important}
+
+/* Brand evolution: deep energy blue + warm copper */
+:root{
+ --brand-primary:#173B5E;
+ --brand-accent:#C45E3B;
+ --brand-surface:#F6F3EC;
+ --brand-soft:#E8EEF3;
+ --brand-ink:#18334A;
+}
+html,body{background:#F6F3EC;color:#18334A}
+.header{background:rgba(246,243,236,.98)!important;border-bottom-color:rgba(23,59,94,.16)!important}
+.nav-links a{color:#173B5E!important}
+.nav-links a:after{background:#C45E3B!important}
+.nav-links a:hover,.nav-links a:focus-visible{color:#C45E3B!important}
+.nav-action,.hero-reimagined .btn-primary,.submit-text{background:#173B5E!important;border-color:#173B5E!important;color:#fffdf7!important}
+.nav-action:hover,.hero-reimagined .btn-primary:hover,.submit-text:hover{background:#C45E3B!important;border-color:#C45E3B!important;color:#fff!important}
+.hero-reimagined h1{color:#173B5E!important}
+.hero-reimagined h1 em{color:#C45E3B!important}
+.hero-reimagined .hero-eyebrow,.hero-reimagined .hero-local,.hero-visual-note{color:#173B5E!important}
+.live-dot{background:#C45E3B!important;box-shadow:0 0 0 5px rgba(196,94,59,.14)!important}
+.eyebrow,.head-note,.inline-link,.sector-more{color:#A94E31!important}
+.section-title,.story-section .about-content .section-title,.contact-intro .section-title,.why-section .section-title{color:#173B5E!important}
+.manifesto-strip,.hero-reimagined .hero-foot,.footer{background:#173B5E!important}
+.manifesto-inner b,.footer-col>b,.footer-contact>a:last-child{color:#E9A184!important}
+.service-card-front .service-meta,.service-card-front .service-meta svg,.service-flip-hint,.sector-top span,.sector-top svg,.process-icon,.about-checks svg,.contact-info-row>span{color:#C45E3B!important}
+.service-card-front .service-tags>span{background:#F5E7E0!important;color:#82432E!important}
+.service-card-back{background:linear-gradient(145deg,#173B5E 0%,#102B46 72%)!important}
+.service-card-back>svg,.service-card-back .service-link{color:#F0A080!important;border-color:#F0A080!important}
+.why-section{background:linear-gradient(135deg,#E8EEF3,#F2F4F2)!important}
+.why-section .eyebrow{color:#A94E31!important}
+.why-section .section-title{color:#173B5E!important}
+.why-section .section-copy{color:#596E80!important}
+.why-list,.why-list>div{border-color:#C9D6E0!important}
+.why-list>div>span{background:#F5E7E0!important;color:#A94E31!important}
+.why-list b{color:#173B5E!important}.why-list small{color:#596E80!important}
+.contact-section{background:#E8EEF3!important}
+.contact-section .eyebrow,.contact-section .contact-info-row small{color:#A94E31!important}
+.contact-section .section-title,.contact-section .contact-info-row b,.contact-section .contact-info-row a{color:#173B5E!important}
+.contact-section .section-copy,.contact-section .contact-info-note p{color:#536A7D!important}
+.contact-section .contact-info-row>span{background:#F5E7E0!important;border-color:#E8C9BB!important;color:#A94E31!important}
+.contact-section .contact-info-note,.contact-section .contact-callout,.contact-section .enquiry-card{background:#FFFDF8!important;border-color:#D4DEE5!important}
+.contact-section .contact-info-note svg{color:#C45E3B!important}
+.contact-section .field-control,.contact-section .field select{color:#173B5E!important;border-color:#CBD7E0!important}
+.contact-section .field-control:focus-within,.contact-section .field select:focus{border-color:#C45E3B!important;box-shadow:0 0 0 3px rgba(196,94,59,.14)!important}
+.contact-section .submit-text{background:#173B5E!important;color:#fffdf7!important}
+.process-card{background:#fffdf8!important;border-color:#D6DFE5!important}
+.process-card .process-icon{background:transparent!important;color:#C45E3B!important}
+.process-card .process-icon span{color:#71869A!important}
+.process-card h3{color:#173B5E!important}.process-card p{color:#596E80!important}
+.floating-contact-icons .floating-call{background:#F6F3EC!important;color:#173B5E!important}
+@media(max-width:760px){
+ .hero-reimagined h1{color:#173B5E!important}
+ .hero-reimagined h1 em{color:#C45E3B!important}
+ .hero-reimagined .hero-eyebrow{color:#173B5E!important}
+ .contact-section .contact-info-row b,.contact-section .contact-info-row a{color:#173B5E!important}
+}
