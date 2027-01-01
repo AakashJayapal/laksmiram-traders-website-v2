@@ -620,3 +620,37 @@ html:not([data-theme="light"]) .service-card-front .service-tags span{background
 @media(max-width:760px){.service-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.service-card,.service-card-inner,.service-card-face{min-height:345px}.service-card-front{padding:0 15px 18px}.service-card-front .service-image{height:120px;margin:0 -15px 15px}.service-card-front h3{font-size:15px;margin-top:25px}.service-card-front>p{font-size:10px}.service-card-back{padding:20px 15px}.service-card-back>svg{margin-top:28px}.service-card-back h3{font-size:16px}.service-card-back>p{font-size:10px}.service-flip-hint{font-size:8px}}
 @media(max-width:420px){.service-grid{grid-template-columns:1fr;gap:16px}.service-card,.service-card-inner,.service-card-face{min-height:330px}.service-card-front .service-image{height:145px}}
 @media(prefers-reduced-motion:reduce){.service-card-inner{transition:none}}
+
+
+/* Light-theme contrast corrections: Why work with us + footer */
+html[data-theme="light"] .why-section{
+  background:linear-gradient(135deg,#edf2f5 0%,#e4ebf0 100%);
+  color:#17283d;
+}
+html[data-theme="light"] .why-section .eyebrow{color:#9b781c}
+html[data-theme="light"] .why-section .section-title,
+html[data-theme="light"] .why-section .title-light{color:#142b43!important}
+html[data-theme="light"] .why-section .section-copy,
+html[data-theme="light"] .why-section .copy-light{color:#5d6e80!important}
+html[data-theme="light"] .why-list{border-color:#cbd6de}
+html[data-theme="light"] .why-list>div{border-color:#cbd6de}
+html[data-theme="light"] .why-list>div>span{background:#dce7ec;color:#98751a}
+html[data-theme="light"] .why-list b{color:#17283d}
+html[data-theme="light"] .why-list small{color:#617285}
+
+html[data-theme="light"] .footer{
+  background:#e7edf1;
+  color:#263b50;
+}
+html[data-theme="light"] .footer-brand p{color:#17283d}
+html[data-theme="light"] .footer-brand small{color:#617285}
+html[data-theme="light"] .footer-col{color:#536477}
+html[data-theme="light"] .footer-col>b{color:#98751a}
+html[data-theme="light"] .footer-col a{color:#536477}
+html[data-theme="light"] .footer-col a:hover{color:#102b50}
+html[data-theme="light"] .footer-phone{color:#17283d!important}
+html[data-theme="light"] .footer-contact span{color:#536477}
+html[data-theme="light"] .footer-contact>a:last-child{color:#98751a}
+html[data-theme="light"] .footer-bottom{color:#718092;border-color:#cbd6de}
+html[data-theme="light"] .footer-bottom a{color:#263b50}
+html[data-theme="light"] .footer-bottom a:hover{color:#98751a}
