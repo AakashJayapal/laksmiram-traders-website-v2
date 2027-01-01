@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
 @import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap");
 @import "tailwindcss";
@@ -989,7 +990,7 @@ html,body{background:var(--ivory);color:var(--ink);font-family:var(--font-body)}
 @media(max-width:420px){.sector-grid,.process-grid{grid-template-columns:1fr}.sector-image{height:170px}.service-card,.service-card-inner,.service-card-face{min-height:385px}.hero-reimagined h1{font-size:44px}.hero-visual .cinema-footer{gap:6px}.hero-visual .cinema-footer>div{padding:8px}.footer-main{grid-template-columns:1fr}.footer-brand{grid-column:auto}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.service-card-inner,.sector-card,.hero-bg{animation:none;transition:none}}
 
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
 :root{--forest:#153c2d;--forest-deep:#0d2b20;--leaf:#78946a;--ink:#23382d;--muted:#69766b;--ivory:#f4f1e8;--sage:#e7ebe1;--line:#d8ded2;--white:#fffdf7;--brass:#ad8a50;--font-display:"Cormorant Garamond",Georgia,serif;--font-body:"Manrope",Arial,sans-serif}
 html,body{background:var(--ivory);color:var(--ink);font-family:var(--font-body)}body{font-size:14px;letter-spacing:-.012em}h1,h2,h3,.section-title,.service-card-title{font-family:var(--font-display);letter-spacing:-.035em}.wrap{width:min(1380px,calc(100% - 104px))}
 .utility-bar{background:#102d22;color:#e5e7dc}.utility-inner{height:40px;font-size:10px;letter-spacing:.08em}.utility-inner svg{color:#c6a66c}
