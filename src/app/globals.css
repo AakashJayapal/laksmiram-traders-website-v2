@@ -770,3 +770,201 @@ html:not([data-theme="light"]) .service-card-front .service-tags>span{background
 @media(prefers-reduced-motion:reduce){
   .service-card-inner,.service-card-front .service-image img,.floating-contact{transition:none}
 }
+
+
+/* ==========================================================
+   LIGHT THEME REBRAND — Botanical Solar / Forest + Ivory
+   No blue or yellow accents. Scoped to light theme only.
+   ========================================================== */
+html[data-theme="light"]{
+  --navy:#174b37;
+  --deep:#102f24;
+  --gold:#78a94a;
+  --gold-2:#4f8037;
+  --ink:#20352a;
+  --muted:#647568;
+  --paper:#f5f6ef;
+  --line:#dce4d8;
+  --white:#fffefa;
+  color-scheme:light;
+}
+html[data-theme="light"] body{background:#f6f7f1;color:#20352a}
+html[data-theme="light"] ::selection{background:#b8d69b;color:#102f24}
+
+/* Header and navigation */
+html[data-theme="light"] .utility-bar{background:#174b37;color:#e9f2e7}
+html[data-theme="light"] .utility-inner svg{color:#b8d69b}
+html[data-theme="light"] .header{background:rgba(250,251,246,.94);border-bottom:1px solid #dce4d8;box-shadow:0 5px 24px #173e2b08}
+html[data-theme="light"] .nav-links{color:#52665a}
+html[data-theme="light"] .nav-links a:hover,
+html[data-theme="light"] .nav-links a:after{color:#245c3d;background:#78a94a}
+html[data-theme="light"] .nav-action{background:#1c593d;color:#fff;border-radius:999px}
+html[data-theme="light"] .nav-action:hover{background:#123d2a}
+html[data-theme="light"] .theme-toggle{background:#edf3e8;color:#245c3d;border-color:#d1dfca;border-radius:999px}
+html[data-theme="light"] .theme-toggle:hover{background:#e1ecd9}
+html[data-theme="light"] .mobile-nav summary{color:#245c3d}
+html[data-theme="light"] .mobile-nav-panel{background:#fffefa;border-color:#dce4d8;border-radius:16px}
+html[data-theme="light"] .mobile-nav-panel a{color:#20352a}
+
+/* Hero: brighter, more editorial composition */
+html[data-theme="light"] .hero{min-height:690px;background:#f0f3e9;color:#20352a}
+html[data-theme="light"] .hero-bg{opacity:.18;filter:saturate(.72) contrast(.9)}
+html[data-theme="light"] .hero-wash{background:linear-gradient(90deg,rgba(246,248,240,.98) 0%,rgba(242,246,235,.94) 48%,rgba(231,239,222,.72) 100%)}
+html[data-theme="light"] .hero-layout{min-height:630px;grid-template-columns:minmax(0,1.08fr) minmax(360px,.92fr);gap:clamp(35px,6vw,88px);align-items:center;padding-top:68px;padding-bottom:74px}
+html[data-theme="light"] .hero-eyebrow{color:#3e7448}
+html[data-theme="light"] .live-dot{background:#78a94a;box-shadow:0 0 0 5px #78a94a20}
+html[data-theme="light"] .hero h1{color:#173d2b;letter-spacing:-.065em}
+html[data-theme="light"] .hero h1 em{color:#568c43}
+html[data-theme="light"] .hero-lead{max-width:560px;color:#52675a}
+html[data-theme="light"] .btn-primary{background:#23613f;color:#fff;border:1px solid #23613f;border-radius:999px;box-shadow:0 12px 26px #1e57351c}
+html[data-theme="light"] .btn-primary:hover{background:#174b31;transform:translateY(-2px)}
+html[data-theme="light"] .btn-underline{color:#315f3d;border-color:#8caf7a}
+html[data-theme="light"] .hero-local{color:#607367}
+html[data-theme="light"] .hero-local svg{color:#4f8a4c}
+html[data-theme="light"] .hero-foot{background:#174b37;color:#eaf2e8}
+html[data-theme="light"] .hero-foot-inner b{color:#9acb78}
+
+/* Consistent section rhythm and warm neutral canvas */
+html[data-theme="light"] .trust-strip{background:#fffefa;border-color:#e0e7dc}
+html[data-theme="light"] .trust-grid svg{color:#568c43}
+html[data-theme="light"] .trust-grid b{color:#20352a}
+html[data-theme="light"] .trust-grid small{color:#68796c}
+html[data-theme="light"] .solutions-section,
+html[data-theme="light"] .process-section,
+html[data-theme="light"] .faq-section{background:#f6f7f1}
+html[data-theme="light"] .sectors-section,
+html[data-theme="light"] .contact-section{background:#eaf0e4}
+html[data-theme="light"] .section{padding-top:112px;padding-bottom:112px}
+html[data-theme="light"] .section-title{color:#1d3d2b}
+html[data-theme="light"] .section-copy{color:#617366}
+html[data-theme="light"] .eyebrow{color:#4e8246;letter-spacing:.17em}
+html[data-theme="light"] .head-note{color:#477847}
+html[data-theme="light"] .head-note span{color:#a4b99a}
+
+/* Solution cards — independent ivory cards, forest reverse */
+html[data-theme="light"] .solutions-section .service-grid{background:transparent!important;gap:22px!important}
+html[data-theme="light"] .service-card-inner{box-shadow:0 14px 34px #254b3010;border-radius:20px}
+html[data-theme="light"] .service-card-face{border:1px solid #e0e7dc;border-radius:20px}
+html[data-theme="light"] .service-card-front{background:#fffefa;color:#20352a}
+html[data-theme="light"] .service-card-front .service-meta svg{color:#5a9148}
+html[data-theme="light"] .service-card-title{color:#203d2b}
+html[data-theme="light"] .service-card-description{color:#647568}
+html[data-theme="light"] .service-card-front .service-tags>span{background:#edf3e9;color:#4c6951;border-radius:999px}
+html[data-theme="light"] .service-flip-hint{color:#477b43}
+html[data-theme="light"] .service-card-back{background:radial-gradient(circle at 100% 0%,#477b4329 0,transparent 45%),linear-gradient(145deg,#20583b,#103522);color:#f4f7ef}
+html[data-theme="light"] .service-back-no{color:#b9d89b}
+html[data-theme="light"] .service-card-back>svg{color:#a7d17e}
+html[data-theme="light"] .service-card-back .service-link{border-color:#a8ce8c;color:#e2f2d5}
+html[data-theme="light"] .service-card-back .service-link:hover{background:#a8ce8c;color:#163a28}
+html[data-theme="light"] .service-back-return{color:#d8e8d0;border-color:#789a75}
+
+/* Application cards and image treatment */
+html[data-theme="light"] .sector-card{background:#fffefa;border:1px solid #dce5d8;border-radius:20px;box-shadow:0 10px 28px #21452d08}
+html[data-theme="light"] .sector-card:hover{border-color:#91b77d;box-shadow:0 18px 38px #21452d14;transform:translateY(-5px)}
+html[data-theme="light"] .sector-top span{color:#5e8b4c}
+html[data-theme="light"] .sector-top svg{color:#5e914b}
+html[data-theme="light"] .sector-card h3{color:#203d2b}
+html[data-theme="light"] .sector-card p{color:#637568}
+html[data-theme="light"] .sector-more{color:#397347}
+
+/* About and feature band */
+html[data-theme="light"] .about-section{background:#fffefa}
+html[data-theme="light"] .about-content{background:#fffefa}
+html[data-theme="light"] .about-content .section-title{color:#1e422e}
+html[data-theme="light"] .about-content .section-copy{color:#617366}
+html[data-theme="light"] .about-checks svg{color:#5b9149}
+html[data-theme="light"] .about-checks span{color:#344b3a}
+html[data-theme="light"] .inline-link{color:#347044;border-color:#91b77d}
+html[data-theme="light"] .feature-band{background:#174b37}
+html[data-theme="light"] .feature-overlay{background:linear-gradient(90deg,rgba(15,48,33,.94),rgba(20,66,43,.72))}
+html[data-theme="light"] .feature-content .eyebrow{color:#b9d99c}
+html[data-theme="light"] .feature-content h2{color:#fff}
+html[data-theme="light"] .feature-content h2 em{color:#b9d99c}
+html[data-theme="light"] .feature-content p{color:#e0eadc}
+
+/* Process and why-us */
+html[data-theme="light"] .process-card{background:#fffefa;border:1px solid #dfe7dc;border-radius:18px;box-shadow:0 10px 28px #244b3008}
+html[data-theme="light"] .process-icon{background:#edf4e9;color:#4d8544;border-radius:13px}
+html[data-theme="light"] .process-icon span{color:#6e9270}
+html[data-theme="light"] .process-card h3{color:#203d2b}
+html[data-theme="light"] .process-card p{color:#647568}
+html[data-theme="light"] .why-section{background:linear-gradient(135deg,#e6eee0,#f1f4eb);color:#20352a}
+html[data-theme="light"] .why-section .eyebrow{color:#477c43!important}
+html[data-theme="light"] .why-section .section-title,
+html[data-theme="light"] .why-section .title-light{color:#1d422d!important}
+html[data-theme="light"] .why-section .section-copy,
+html[data-theme="light"] .why-section .copy-light{color:#607365!important}
+html[data-theme="light"] .why-section .btn-light{color:#28613c!important;border-color:#80a975}
+html[data-theme="light"] .why-list{border-color:#c8d8c2}
+html[data-theme="light"] .why-list>div{border-color:#c8d8c2}
+html[data-theme="light"] .why-list>div>span{background:#d9e9d2;color:#397447}
+html[data-theme="light"] .why-list b{color:#203d2b}
+html[data-theme="light"] .why-list small{color:#647568}
+
+/* FAQ and contact */
+html[data-theme="light"] .faq-items,html[data-theme="light"] .faq-items details{border-color:#d9e3d5}
+html[data-theme="light"] .faq-items summary{color:#203d2b}
+html[data-theme="light"] .faq-items details[open]{background:#fffefa;border-radius:12px}
+html[data-theme="light"] .faq-items details>p{color:#647568}
+html[data-theme="light"] .contact-section{background:#eaf0e4}
+html[data-theme="light"] .contact-intro .section-title{color:#1d422d}
+html[data-theme="light"] .contact-callout{background:#fffefa;border:1px solid #d9e3d5;border-radius:18px}
+html[data-theme="light"] .contact-callout>a{color:#203d2b}
+html[data-theme="light"] .contact-callout>a svg{color:#4f8747}
+html[data-theme="light"] .contact-info-row>span{background:#dcebd5;color:#397447;border-radius:12px}
+html[data-theme="light"] .contact-info-row small{color:#66796a}
+html[data-theme="light"] .contact-info-row b,
+html[data-theme="light"] .contact-info-row a{color:#203d2b}
+html[data-theme="light"] .contact-info-note{background:#fffefa;color:#397447;border:1px solid #d9e3d5;border-radius:16px}
+html[data-theme="light"] .contact-info-note p{color:#617366}
+html[data-theme="light"] .enquiry-card{background:#fffefa;border:1px solid #d9e3d5;border-radius:22px;box-shadow:0 22px 55px #21452d12}
+html[data-theme="light"] .enquiry-heading{border-color:#e4eade}
+html[data-theme="light"] .enquiry-heading h3{color:#203d2b}
+html[data-theme="light"] .field{color:#3d5744}
+html[data-theme="light"] .field-control,
+html[data-theme="light"] .field select{background:#fbfcf8;border-color:#d7e2d2;color:#405c48;border-radius:10px}
+html[data-theme="light"] .field-control:focus-within,
+html[data-theme="light"] .field select:focus{border-color:#75a76a;box-shadow:0 0 0 3px #78a94a20}
+html[data-theme="light"] .submit-text{background:#23613f;color:#fff;border-radius:999px}
+html[data-theme="light"] .submit-text:hover{background:#174b31}
+
+/* Footer and contact controls */
+html[data-theme="light"] .footer{background:#173f2d;color:#e9f1e6}
+html[data-theme="light"] .footer-brand p{color:#fff}
+html[data-theme="light"] .footer-brand small{color:#c5d6c0}
+html[data-theme="light"] .footer-col{color:#d0ddcc}
+html[data-theme="light"] .footer-col>b{color:#b9d99c}
+html[data-theme="light"] .footer-col a{color:#d0ddcc}
+html[data-theme="light"] .footer-col a:hover{color:#b9d99c}
+html[data-theme="light"] .footer-phone{color:#fff!important}
+html[data-theme="light"] .footer-contact span{color:#c5d6c0}
+html[data-theme="light"] .footer-contact>a:last-child{color:#b9d99c}
+html[data-theme="light"] .footer-bottom{border-color:#ffffff28;color:#b8cbb4}
+html[data-theme="light"] .footer-bottom a{color:#e5eee1}
+html[data-theme="light"] .mobile-contact-bar{background:#fffefa;border-color:#dce4d8}
+html[data-theme="light"] .mobile-contact-bar a{color:#245c3d}
+html[data-theme="light"] .mobile-contact-bar a:nth-child(2){background:#e7f1e1;color:#27613b}
+html[data-theme="light"] .mobile-contact-bar a:nth-child(3){background:#1c593d;color:#fff}
+html[data-theme="light"] .floating-whatsapp{background:#23844b;color:#fff}
+html[data-theme="light"] .floating-call{background:#dcebd5;color:#174b37}
+
+/* More generous, responsive section geometry */
+@media(min-width:1200px){
+  html[data-theme="light"] .wrap{width:min(1280px,calc(100% - 88px))}
+  html[data-theme="light"] .service-grid{gap:24px!important}
+  html[data-theme="light"] .sector-grid{gap:20px}
+  html[data-theme="light"] .footer-main{gap:56px}
+}
+@media(max-width:760px){
+  html[data-theme="light"] .hero{min-height:620px}
+  html[data-theme="light"] .hero-layout{min-height:600px;grid-template-columns:1fr;padding-top:54px;padding-bottom:70px}
+  html[data-theme="light"] .hero h1{font-size:clamp(45px,11vw,68px)}
+  html[data-theme="light"] .section{padding-top:78px;padding-bottom:78px}
+  html[data-theme="light"] .solutions-section .service-grid{gap:14px!important}
+  html[data-theme="light"] .sector-grid{gap:14px}
+  html[data-theme="light"] .footer{background:#173f2d}
+}
+@media(max-width:420px){
+  html[data-theme="light"] .hero h1{font-size:43px}
+  html[data-theme="light"] .section{padding-top:66px;padding-bottom:66px}
+}
