@@ -4,6 +4,8 @@ import { ArrowDown, ArrowUpRight, BatteryCharging, Building2, Check, ChevronDown
 import EnquiryForm from "@/components/enquiry-form";
 import ThemeToggle from "@/components/theme-toggle";
 import SolarScene from "@/components/solar-scene";
+import SolutionCard from "@/components/solution-card";
+import FloatingContact from "@/components/floating-contact";
 
 const phone = "tel:+918122277007";
 const phoneDisplay = "+91 81222 77007";
@@ -69,7 +71,7 @@ export default function Home(){
 
   <section id="solutions" className="section solutions-section"><div className="wrap">
    <div className="section-head-row"><SectionTitle eyebrow="Our solutions" title="One partner for your energy requirements." copy="Explore our core solution areas. Each recommendation starts with understanding your site, usage and the equipment you need to support."/><div className="head-note">01 <span>/</span> SOLUTIONS</div></div>
-   <div className="service-grid">{services.map(s=><article className="service-card" key={s.no}><div className="service-card-inner"><div className="service-card-face service-card-front"><div className="service-image"><Image src={s.image} alt={s.title} fill sizes="(max-width: 760px) 90vw, 25vw"/></div><div className="service-meta"><span>{s.no}</span><s.icon size={26} strokeWidth={1.55}/></div><h3>{s.title}</h3><p>{s.desc}</p><div className="service-tags">{s.tags.map(t=><span key={t}>{t}</span>)}</div><span className="service-flip-hint">Explore solution <ArrowUpRight size={13}/></span></div><div className="service-card-face service-card-back"><span className="service-back-no">{s.no} / SOLUTION</span><s.icon size={34} strokeWidth={1.4}/><h3>{s.title}</h3><p>{s.desc}</p><div className="service-back-tags">{s.tags.map(t=><span key={t}>{t}</span>)}</div><a href="#contact" aria-label={"Enquire about "+s.title} className="service-link">Discuss your requirement <ArrowUpRight size={17}/></a></div></div></article>)}</div>
+   <div className="service-grid">{services.map(s=><SolutionCard key={s.no} solution={s}/>)}</div>
   </div></section>
 
   <section id="sectors" className="section sectors-section"><div className="wrap">
@@ -92,7 +94,7 @@ export default function Home(){
   </div></section>
 
   <footer className="footer"><div className="wrap"><div className="footer-main"><div className="footer-brand"><Image src="/laksmiram-logo.webp" alt="Laksmiram Traders" width={190} height={80}/><p>Leaders in solar power solutions.</p><small>Complete solar energy and power backup solutions.</small></div><div className="footer-col"><b>Explore</b><a href="#solutions">Our solutions</a><a href="#sectors">Who we serve</a><a href="#approach">Our process</a><a href="#about">About us</a><a href="#faq">FAQs</a></div><div className="footer-col"><b>Our solutions</b><a href="#solutions">Solar power systems</a><a href="#solutions">Solar UPS & battery backup</a><a href="#solutions">Industrial UPS</a><a href="#solutions">System integration</a></div><div className="footer-col footer-contact"><b>Get in touch</b><a className="footer-phone" href={phone}>{phoneDisplay}</a><a href="mailto:laksmiramtraders@gmail.com">laksmiramtraders@gmail.com</a><span>21/1/6, 4th Street, Gandhi Nagar,<br/>Tiruvannamalai – 606601</span><a href={whatsapp} target="_blank" rel="noreferrer">WhatsApp us <ArrowUpRight size={14}/></a></div></div><div className="footer-bottom"><span>© {new Date().getFullYear()} Laksmiram Traders. All rights reserved.</span><span>Based in Tiruvannamalai · Serving Tamil Nadu</span><a href="#top">Back to top ↑</a></div></div></footer>
-  <div className="floating-contact" aria-label="Quick contact"><a className="floating-whatsapp" href={whatsapp} target="_blank" rel="noopener noreferrer" aria-label="Chat with Laksmiram Traders on WhatsApp" title="WhatsApp us"><MessageCircle size={22}/><span>WhatsApp</span></a><a className="floating-call" href={phone} aria-label={"Call Laksmiram Traders at "+phoneDisplay} title={"Call "+phoneDisplay}><Phone size={21}/><span>Call us</span></a></div>
+  <FloatingContact whatsapp={whatsapp} phone={phone}/>
   <div className="mobile-contact-bar"><a href={phone}><Phone size={17}/> Call</a><a href={whatsapp} target="_blank" rel="noreferrer"><MessageCircle size={17}/> WhatsApp</a><a href="#contact"><ArrowUpRight size={17}/> Enquire</a></div>
  </main>
 }
