@@ -8,6 +8,7 @@ export default function EnquiryForm() {
   const [status, setStatus] = useState("");
   const [busy, setBusy] = useState(false);
   const [success, setSuccess] = useState(false);
+  const [fallbackUrl, setFallbackUrl] = useState("");
 
   async function submit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -15,6 +16,8 @@ export default function EnquiryForm() {
     setBusy(true);
     setStatus("");
     setSuccess(false);
+    setFallbackUrl("");
+
     const formElement = e.currentTarget;
     const form = new FormData(formElement);
     const payload = {
@@ -30,22 +33,35 @@ export default function EnquiryForm() {
       setBusy(false);
       return;
     }
+
+    const whatsappText = encodeURIComponent(
+      `Hello Laksmiram Traders,\nName: ${payload.name}\nPhone: ${payload.phone}\nEmail: ${payload.email || "Not provided"}\nRequirement: ${payload.requirement}\nMessage: ${payload.message || "None"}`
+    );
+    const whatsappUrl = `https://wa.me/918122277007?text=${whatsappText}`;
+
     try {
       if (!supabase) {
-        const msg = encodeURIComponent(`Hello Laksmiram Traders,\nName: ${payload.name}\nPhone: ${payload.phone}\nEmail: ${payload.email || "Not provided"}\nRequirement: ${payload.requirement}\nMessage: ${payload.message || "None"}`);
-        window.open(`https://wa.me/918122277007?text=${msg}`, "_blank", "noopener,noreferrer");
-        setStatus("Your enquiry is ready in WhatsApp. Please send the message to complete your enquiry.");
-        setSuccess(true);
-        setBusy(false);
+        setFallbackUrl(whatsappUrl);
+        setStatus("Online form submission is not configured. Please send your enquiry through WhatsApp.");
         return;
       }
-      const { error } = await supabase.from("enquiries").insert(payload);
-      if (error) throw error;
+
+      const { error } = await supabase.from("enquiries").insert([payload]);
+      if (error) {
+        console.error("Laksmiram enquiry insert failed:", error);
+        setFallbackUrl(whatsappUrl);
+        setStatus(`We couldn't save your enquiry online (${error.message}). You can send it through WhatsApp instead.`);
+        return;
+      }
+
       setStatus("Thank you. Your enquiry has been received. Our team will contact you.");
       setSuccess(true);
       formElement.reset();
-    } catch {
-      setStatus("We couldn't submit your enquiry. Please call or WhatsApp us directly.");
+    } catch (error) {
+      console.error("Laksmiram enquiry submission failed:", error);
+      const message = error instanceof Error ? error.message : "Unexpected network error";
+      setFallbackUrl(whatsappUrl);
+      setStatus(`The online submission failed (${message}). Please send your enquiry through WhatsApp instead.`);
     } finally {
       setBusy(false);
     }
@@ -65,7 +81,10 @@ export default function EnquiryForm() {
       <label className="field field-wide"><span>Project location and details <small>Optional</small></span><span className="field-control field-textarea"><MapPin size={16}/><textarea name="message" rows={4} maxLength={1500} placeholder="Your city, property type and a short note about your power requirement..."/></span></label>
     </div>
     <button type="submit" disabled={busy} aria-busy={busy} className="submit-text">{busy ? <><span className="submit-spinner" aria-hidden="true"/> Sending enquiry...</> : <><Send size={16} aria-hidden="true"/><span>Submit enquiry</span><ArrowUpRight size={17} aria-hidden="true"/></>}</button>
-    {status && <p role="status" aria-live="polite" className={success ? "form-status form-success" : "form-status"}>{success && <CheckCircle2 size={16}/>} {status}</p>}
+    {status && <div role="status" aria-live="polite" className={success ? "form-status form-success" : "form-status"}>
+      {success && <CheckCircle2 size={16}/>}<span>{status}</span>
+      {fallbackUrl && <a href={fallbackUrl} target="_blank" rel="noopener noreferrer" className="form-fallback-link">Continue with WhatsApp <ArrowUpRight size={14}/></a>}
+    </div>}
     <p className="privacy-note"><MessageSquareText size={13}/> Your details will only be used to respond to this enquiry.</p>
   </form>;
 }
