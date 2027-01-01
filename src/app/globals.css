@@ -587,3 +587,36 @@ html[data-theme="light"] .theme-toggle:hover{background:#edf2f5}
 @media(max-width:1050px){.hero-aside.cinematic-solar{width:390px;flex-basis:390px;transform:none}.cinema-canvas{height:245px}}
 @media(max-width:760px){.hero-aside.cinematic-solar{display:none}}
 @media(prefers-reduced-motion:reduce){.hero-aside.cinematic-solar{transform:none;transition:none}}
+
+
+/* Floating, accessible flip cards for the solutions grid */
+.service-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:42px;background:transparent;border:0;align-items:stretch}
+.service-card{min-height:360px;padding:0;background:transparent!important;border:0;border-radius:18px;overflow:visible;perspective:1200px;transform:none!important;box-shadow:none!important}
+.service-card:hover{background:transparent!important;transform:none!important;box-shadow:none!important}
+.service-card-inner{position:relative;min-height:360px;height:100%;border-radius:18px;transform-style:preserve-3d;transition:transform .75s cubic-bezier(.2,.7,.2,1);box-shadow:0 12px 30px #071b3310}
+.service-card:hover .service-card-inner,.service-card:focus-within .service-card-inner{transform:rotateY(180deg)}
+.service-card-face{position:absolute;inset:0;min-height:360px;border:1px solid #dce4e9;border-radius:18px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:#fff}
+.service-card-front{padding:0 22px 24px}
+.service-card-front .service-image{height:150px;margin:0 -22px 18px}
+.service-card-front .service-meta{margin-top:0}
+.service-card-front h3{margin:30px 0 0;font-size:18px}
+.service-card-front>p{margin:12px 0 0}
+.service-card-front .service-tags{margin-top:15px}
+.service-flip-hint{display:flex;align-items:center;gap:5px;margin-top:17px;color:#a17c1b;font-size:9px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.service-card-back{display:flex;flex-direction:column;align-items:flex-start;padding:27px 24px;background:radial-gradient(circle at 100% 0%,#f6e9bd 0,transparent 42%),linear-gradient(145deg,#10283b,#071626);color:#f4f7fa;transform:rotateY(180deg)}
+.service-back-no{color:#e3c15a;font-size:9px;font-weight:800;letter-spacing:.16em}
+.service-card-back>svg{margin-top:38px;color:#f2c94c}
+.service-card-back h3{margin:20px 0 0;color:#fff;font-size:20px}
+.service-card-back>p{margin:13px 0 0;color:#b8c7d2;font-size:12px;line-height:1.85}
+.service-back-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:20px}
+.service-back-tags span{padding:7px 9px;border:1px solid #ffffff25;border-radius:5px;color:#d8e1e8;font-size:9px}
+.service-card-back .service-link{position:static;display:inline-flex;align-items:center;gap:8px;width:auto;height:auto;margin-top:auto;padding:11px 13px;border:1px solid #e6c45f;border-radius:7px;color:#f5d36c;font-size:10px;font-weight:800}
+.service-card-back .service-link:hover{background:#f2c94c;color:#071626}
+html[data-theme="dark"] .service-card-front,html:not([data-theme="light"]) .service-card-front{background:#0d2237;border-color:#ffffff18}
+html:not([data-theme="light"]) .service-card-front h3{color:#edf4fb}
+html:not([data-theme="light"]) .service-card-front>p{color:#a3b4c4}
+html:not([data-theme="light"]) .service-card-front .service-tags span{background:#172e43;color:#b7c5d2}
+@media(max-width:1050px){.service-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.service-card,.service-card-inner,.service-card-face{min-height:350px}}
+@media(max-width:760px){.service-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.service-card,.service-card-inner,.service-card-face{min-height:345px}.service-card-front{padding:0 15px 18px}.service-card-front .service-image{height:120px;margin:0 -15px 15px}.service-card-front h3{font-size:15px;margin-top:25px}.service-card-front>p{font-size:10px}.service-card-back{padding:20px 15px}.service-card-back>svg{margin-top:28px}.service-card-back h3{font-size:16px}.service-card-back>p{font-size:10px}.service-flip-hint{font-size:8px}}
+@media(max-width:420px){.service-grid{grid-template-columns:1fr;gap:16px}.service-card,.service-card-inner,.service-card-face{min-height:330px}.service-card-front .service-image{height:145px}}
+@media(prefers-reduced-motion:reduce){.service-card-inner{transition:none}}
