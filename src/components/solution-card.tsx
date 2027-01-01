@@ -2,21 +2,19 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import type { LucideIcon } from "lucide-react";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, BatteryCharging, Settings2, Sun, Zap } from "lucide-react";
 
 type Solution = {
   no: string;
   image: string;
-  icon: LucideIcon;
   title: string;
   desc: string;
   tags: string[];
 };
 
-export default function SolutionCard({ solution }: { solution: Solution }) {
+export default function SolutionCard({ solution, iconKey }: { solution: Solution; iconKey: string }) {
   const [flipped, setFlipped] = useState(false);
-  const Icon = solution.icon;
+  const Icon = iconKey === "01" ? Sun : iconKey === "02" ? BatteryCharging : iconKey === "03" ? Zap : Settings2;
 
   return (
     <article className={`service-card${flipped ? " is-flipped" : ""}`}>
