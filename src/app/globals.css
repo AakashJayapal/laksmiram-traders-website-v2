@@ -1583,3 +1583,23 @@ html[data-theme="light"] .floating-contact-icons .floating-whatsapp svg,
 @media(max-width:600px){
  .enquiry-card>button.submit-text{min-height:46px!important;padding:13px 18px!important;gap:9px!important}
 }
+
+/* Footer legibility: raise contrast for supporting copy and address */
+html[data-theme="light"] .footer .footer-brand small,
+html[data-theme="light"] .footer .footer-contact span,
+html[data-theme="light"] .footer .footer-col a,
+html[data-theme="light"] .footer .footer-bottom,
+.footer .footer-brand small,
+.footer .footer-contact span,
+.footer .footer-col a,
+.footer .footer-bottom{
+ color:#E5EDF8!important;
+ opacity:1!important;
+}
+.footer .footer-contact span{display:block;color:#E5EDF8!important;line-height:1.85!important;font-size:12px!important}
+.footer .footer-brand small{display:block;color:#E5EDF8!important;line-height:1.85!important;font-size:12px!important;max-width:330px}
+.footer .footer-col a{color:#E5EDF8!important}
+.footer .footer-col>b{color:#F0A98B!important}
+.footer .footer-phone{color:#FFFFFF!important}
+.footer .footer-bottom{color:#DCE7F5!important}
+.footer .footer-bottom a{color:#FFFFFF!important}
