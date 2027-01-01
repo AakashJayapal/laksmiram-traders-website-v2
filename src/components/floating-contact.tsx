@@ -7,13 +7,17 @@ export default function FloatingContact({ whatsapp, phone }: { whatsapp: string;
   const [hidden, setHidden] = useState(false);
 
   useEffect(() => {
-    const target = document.getElementById("sectors");
-    if (!target || !("IntersectionObserver" in window)) return;
-    const observer = new IntersectionObserver(([entry]) => setHidden(entry.isIntersecting), {
-      threshold: 0.12,
-      rootMargin: "-8% 0px -8% 0px",
-    });
-    observer.observe(target);
+    const targets = ["sectors", "footer"].map(id => document.getElementById(id)).filter(Boolean) as Element[];
+    if (!targets.length || !("IntersectionObserver" in window)) return;
+    const visible = new Set<Element>();
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) visible.add(entry.target);
+        else visible.delete(entry.target);
+      });
+      setHidden(visible.size > 0);
+    }, { threshold: 0.08, rootMargin: "-6% 0px -6% 0px" });
+    targets.forEach(target => observer.observe(target));
     return () => observer.disconnect();
   }, []);
 
