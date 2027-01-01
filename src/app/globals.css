@@ -1084,3 +1084,15 @@ html,body{background:var(--brand-surface);color:var(--brand-primary)}
  .feature-content h2,.feature-content h2 em{color:#fffdf6!important}
  .contact-section .contact-info-row b,.contact-section .contact-info-row a{font-size:13px!important}
 }
+
+/* Compact floating contact controls */
+.floating-contact-icons{display:flex;flex-direction:column;align-items:center;gap:12px}
+.floating-contact-icons>a{width:54px;height:54px;min-width:54px;min-height:54px;padding:0!important;display:grid!important;place-items:center;border-radius:50%!important;box-shadow:0 8px 24px rgba(13,42,29,.2);transition:transform .2s ease,box-shadow .2s ease}
+.floating-contact-icons>a:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(13,42,29,.25)}
+.floating-contact-icons>a span{display:none!important}
+.floating-contact-icons .floating-whatsapp{background:#16864b!important;color:#fff!important}
+.floating-contact-icons .floating-whatsapp svg{width:27px;height:27px}
+.floating-contact-icons .floating-call{background:#f5f2e9!important;color:#174632!important;border:1px solid rgba(23,70,50,.16)}
+.floating-contact-icons .floating-call svg{width:23px;height:23px}
+.floating-contact-icons>a:focus-visible{outline:3px solid #174632;outline-offset:4px}
+@media(max-width:760px){.floating-contact-icons{right:14px;bottom:86px;gap:10px}.floating-contact-icons>a{width:48px;height:48px;min-width:48px;min-height:48px}}
