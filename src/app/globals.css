@@ -1762,3 +1762,26 @@ html[data-theme="light"] .footer .footer-bottom,
 .enquiry-card>button.submit-text:active{
  transform:translateY(0);
 }
+
+/* Keep the Why section CTA readable in its default and hover states */
+.why-section a.btn-light{
+ display:inline-flex!important;align-items:center!important;justify-content:flex-start!important;
+ gap:11px!important;width:max-content!important;min-width:0!important;
+ height:auto!important;min-height:44px!important;padding:12px 2px!important;
+ background:transparent!important;border:0!important;
+ border-bottom:1px solid #C45E3B!important;
+ color:#1769FF!important;font-size:11px!important;font-weight:800!important;
+ line-height:1.4!important;letter-spacing:.08em!important;text-decoration:none!important;
+ opacity:1!important;visibility:visible!important;
+}
+.why-section a.btn-light svg{display:block!important;flex:0 0 auto!important;color:currentColor!important}
+@media(hover:hover){
+ .why-section a.btn-light:hover{
+  padding-left:16px!important;padding-right:16px!important;
+  background:#C45E3B!important;border:1px solid #C45E3B!important;
+  border-radius:4px!important;color:#fff!important;
+ }
+}
+.why-section a.btn-light:focus-visible{
+ outline:3px solid #C45E3B!important;outline-offset:4px!important;
+}
