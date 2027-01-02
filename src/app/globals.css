@@ -1797,3 +1797,39 @@ html[data-theme="light"] .footer .footer-bottom,
  outline-offset:3px!important;
  box-shadow:none!important;
 }
+
+/* Final repair: the Why-section CTA must never render as an empty copper block */
+.why-section a.btn-light{
+ width:fit-content!important;
+ min-width:0!important;
+ min-height:44px!important;
+ height:auto!important;
+ padding:12px 2px!important;
+ display:inline-flex!important;
+ align-items:center!important;
+ justify-content:flex-start!important;
+ gap:10px!important;
+ background:transparent!important;
+ color:#1769FF!important;
+ border:0!important;
+ border-bottom:1px solid #C45E3B!important;
+ font-family:var(--font-body)!important;
+ font-size:11px!important;
+ font-weight:800!important;
+ line-height:1.4!important;
+ letter-spacing:.1em!important;
+ text-indent:0!important;
+ -webkit-text-fill-color:#1769FF!important;
+ opacity:1!important;
+ visibility:visible!important;
+}
+.why-section a.btn-light svg{display:inline-block!important;opacity:1!important;visibility:visible!important}
+.why-section a.btn-light:hover{
+ background:#C45E3B!important;
+ color:#fff!important;
+ -webkit-text-fill-color:#fff!important;
+ border:1px solid #C45E3B!important;
+ border-radius:4px!important;
+ padding:12px 16px!important;
+}
+.why-section a.btn-light:hover svg{color:#fff!important}
