@@ -1751,3 +1751,14 @@ html[data-theme="light"] .footer .footer-bottom,
 .mobile-contact-bar a.whatsapp:hover{
  background:#128C4A!important;border-color:#128C4A!important;color:#fff!important;
 }
+
+/* Enquiry submit: remove inherited green focus ring and use brand copper */
+.enquiry-card>button.submit-text:focus,
+.enquiry-card>button.submit-text:focus-visible{
+ outline:3px solid #C45E3B!important;
+ outline-offset:4px!important;
+ box-shadow:0 0 0 2px #fff!important;
+}
+.enquiry-card>button.submit-text:active{
+ transform:translateY(0);
+}
