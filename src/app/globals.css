@@ -1635,3 +1635,43 @@ html[data-theme="light"] .footer .footer-bottom,
 @media(max-width:760px){
  .footer .footer-brand img{height:88px!important;max-width:210px!important}
 }
+
+/* Contact section storytelling image: family and rooftop solar */
+.contact-story-visual{
+ position:relative;
+ width:100%;
+ min-height:260px;
+ margin-top:34px;
+ overflow:hidden;
+ border-radius:18px;
+ background-image:linear-gradient(90deg,rgba(11,35,62,.68),rgba(11,35,62,.05) 78%),url("https://www.edp.pt/media/gsiiqfjz/edp-energiasolarexcedentes.webp");
+ background-size:cover;
+ background-position:center 43%;
+ box-shadow:0 18px 45px rgba(16,43,80,.12);
+}
+.contact-story-caption{
+ position:absolute;
+ left:24px;
+ bottom:24px;
+ display:flex;
+ flex-direction:column;
+ gap:9px;
+ color:#fff;
+}
+.contact-story-caption span{
+ color:#d9e7ff;
+ font-size:9px;
+ font-weight:800;
+ letter-spacing:.18em;
+}
+.contact-story-caption strong{
+ font-family:var(--font-display);
+ font-size:clamp(23px,2.3vw,32px);
+ font-weight:600;
+ line-height:1.08;
+ letter-spacing:-.03em;
+}
+@media(max-width:760px){
+ .contact-story-visual{min-height:220px;margin-top:26px;background-position:center}
+ .contact-story-caption{left:18px;bottom:18px}
+}
