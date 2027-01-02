@@ -1785,3 +1785,15 @@ html[data-theme="light"] .footer .footer-bottom,
 .why-section a.btn-light:focus-visible{
  outline:3px solid #C45E3B!important;outline-offset:4px!important;
 }
+
+/* Enquiry CTA: show accessible copper focus only for keyboard navigation.
+   Mouse/touch focus should not leave a permanent double outline. */
+.enquiry-card>button.submit-text:focus{
+ outline:none!important;
+ box-shadow:none!important;
+}
+.enquiry-card>button.submit-text:focus-visible{
+ outline:2px solid #C45E3B!important;
+ outline-offset:3px!important;
+ box-shadow:none!important;
+}
