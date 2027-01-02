@@ -1697,3 +1697,18 @@ html[data-theme="light"] .footer .footer-bottom,
  }
  .header .logo,.header .nav-tools{position:relative;z-index:3}
 }
+
+/* Header CTA hover: electric blue to bright copper */
+@media (hover:hover) and (min-width:761px){
+ .header .nav-action,
+ .header .nav-action:visited{
+  transition:background-color .22s ease,border-color .22s ease,color .22s ease,transform .22s ease!important;
+ }
+ .header .nav-action:hover,
+ .header .nav-action:focus-visible{
+  background:#D87958!important;
+  border-color:#D87958!important;
+  color:#fff!important;
+  transform:translateY(-2px);
+ }
+}
