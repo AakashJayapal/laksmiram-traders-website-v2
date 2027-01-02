@@ -54,7 +54,28 @@ export default function EnquiryForm() {
         return;
       }
 
-      setStatus("Thank you. Your enquiry has been received. Our team will contact you.");
+      // The enquiry is already safely stored. Send the team email notification
+      // separately so an email-provider outage never loses the customer's enquiry.
+      let emailSent = false;
+      try {
+        const notification = await fetch("/api/enquiry-notification", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload),
+        });
+        if (notification.ok) {
+          const result = await notification.json();
+          emailSent = result.sent === true;
+        }
+      } catch (notificationError) {
+        console.error("Laksmiram email notification request failed:", notificationError);
+      }
+
+      setStatus(
+        emailSent
+          ? "Thank you. Your enquiry has been received and our team has been notified by email."
+          : "Thank you. Your enquiry has been received. Our team will contact you. Email notification setup is still pending."
+      );
       setSuccess(true);
       formElement.reset();
     } catch (error) {
