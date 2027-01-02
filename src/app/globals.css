@@ -1675,3 +1675,25 @@ html[data-theme="light"] .footer .footer-bottom,
  .contact-story-visual{min-height:220px;margin-top:26px;background-position:center}
  .contact-story-caption{left:18px;bottom:18px}
 }
+
+/* Desktop navigation: centre the link group against the viewport, not the flex gaps */
+@media(min-width:761px){
+ .header .nav{
+  position:relative!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:space-between!important;
+ }
+ .header .nav-links{
+  position:absolute!important;
+  left:50%!important;
+  top:50%!important;
+  transform:translate(-50%,-50%)!important;
+  flex:0 1 auto!important;
+  width:max-content!important;
+  margin:0!important;
+  justify-content:center!important;
+  z-index:2;
+ }
+ .header .logo,.header .nav-tools{position:relative;z-index:3}
+}
