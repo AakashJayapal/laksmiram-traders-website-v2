@@ -1609,3 +1609,13 @@ html[data-theme="light"] .footer .footer-bottom,
  color:#F08A68!important;
  text-shadow:0 2px 18px rgba(196,94,59,.10)!important;
 }
+
+/* Mobile bottom navigation: official WhatsApp brand green */
+.mobile-contact-bar a:nth-child(2){
+ background:#25D366!important;
+ color:#FFFFFF!important;
+}
+.mobile-contact-bar a:nth-child(2) svg{
+ color:#FFFFFF!important;
+ stroke:#FFFFFF!important;
+}
