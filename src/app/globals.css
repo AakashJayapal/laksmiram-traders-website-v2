@@ -1712,3 +1712,42 @@ html[data-theme="light"] .footer .footer-bottom,
   transform:translateY(-2px);
  }
 }
+
+/* Consistent copper hover treatment across every interactive CTA */
+@media (hover:hover){
+ .btn-primary:hover,
+ .btn-light:hover,
+ .btn-underline:hover,
+ .inline-link:hover,
+ .service-link:hover,
+ .service-back-return:hover,
+ .sector-more:hover,
+ .submit-text:hover,
+ .enquiry-card button:hover,
+ .contact-callout a:hover,
+ .contact-info-note a:hover,
+ .footer-contact>a:hover,
+ .feature-content .btn-primary:hover,
+ .hero-reimagined .hero-ctas a:hover,
+ a[class*="button"]:hover,
+ button[class*="button"]:hover{
+  background-color:#C45E3B!important;
+  border-color:#C45E3B!important;
+  color:#FFFFFF!important;
+  transition:background-color .22s ease,border-color .22s ease,color .22s ease,transform .22s ease;
+ }
+ .btn-underline:hover,.inline-link:hover,.sector-more:hover,.service-back-return:hover{
+  text-decoration-color:#C45E3B!important;
+ }
+ .service-card-back .service-link:hover,
+ .service-card .service-link:hover{
+  background:#C45E3B!important;
+  border-color:#C45E3B!important;
+  color:#fff!important;
+ }
+}
+/* Preserve the WhatsApp brand green while other actions use copper */
+.floating-whatsapp:hover,.floating-contact-icons .floating-whatsapp:hover,
+.mobile-contact-bar a.whatsapp:hover{
+ background:#128C4A!important;border-color:#128C4A!important;color:#fff!important;
+}
