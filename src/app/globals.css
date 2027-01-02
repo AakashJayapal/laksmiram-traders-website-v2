@@ -1833,3 +1833,48 @@ html[data-theme="light"] .footer .footer-bottom,
  padding:12px 16px!important;
 }
 .why-section a.btn-light:hover svg{color:#fff!important}
+
+
+/* Accessibility pass: consistent keyboard focus, readable form hints and CTA hierarchy */
+:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{
+  outline:3px solid #1769FF!important;
+  outline-offset:4px!important;
+  box-shadow:0 0 0 2px #FFFFFF!important;
+}
+:where(.hero,.feature-band,.why-section,.footer) :where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{
+  outline-color:#F0A98B!important;
+  box-shadow:0 0 0 2px #071B33!important;
+}
+:where(input,textarea,select)::placeholder{
+  color:#596777!important;
+  opacity:1!important;
+}
+:where(input,textarea,select):disabled{
+  color:#526170;
+}
+:where(.field>span:first-child,.field label){
+  color:#17283D;
+}
+:where(.nav-links a,.footer-col a,.footer-bottom a,.contact-info-row a){
+  text-underline-offset:4px;
+}
+:where(.nav-links a:focus-visible,.footer-col a:focus-visible,.footer-bottom a:focus-visible){
+  border-radius:2px;
+}
+:where(.btn-primary,.nav-action){
+  font-weight:800;
+}
+:where(.btn-underline,.btn-light,.inline-link,.sector-more){
+  text-decoration:none;
+}
+:where(.btn-underline,.btn-light,.inline-link):focus-visible{
+  border-radius:3px;
+}
+@media(prefers-reduced-motion:reduce){
+  :where(a,button,summary,.service-card,.sector-card){
+    scroll-behavior:auto!important;
+    transition-duration:.01ms!important;
+    animation-duration:.01ms!important;
+    animation-iteration-count:1!important;
+  }
+}
